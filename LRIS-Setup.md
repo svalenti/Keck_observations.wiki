@@ -1,5 +1,3 @@
-# Keck Observing Setup for LRIS:
-
 ## Wavelength calibration lamps (arcs):
 * Hg, Ne, Cd, Ar, Zn, Kr, Xe
 
