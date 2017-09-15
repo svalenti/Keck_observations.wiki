@@ -4,9 +4,12 @@
 ## Flat lamps:
 * flamp1 and flamp2
 
-## Gratings/Central Wavelengths
+## Gratings
 * 600/4000 (blue)
 * 400/8500 (red)
+
+## Central Wavelength
+* 7770 (red; Wavelen)
 
 ## Diachroic
 * 560
@@ -17,6 +20,7 @@
 ## Gain
 * Red - high
 * Blue - low
+
 
 ## Schedules setup:
 SLITMASK1: direct BC=5920 <br>
