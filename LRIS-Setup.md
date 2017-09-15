@@ -11,6 +11,13 @@
 ## Diachroic
 * 560
 
+## Binning:
+* 1x1
+
+## Gain
+* Red - high
+* Blue - low
+
 ## Schedules setup:
 SLITMASK1: direct BC=5920 <br>
 SLITMASK2: GOH_LRIS BC=2466 <br>
