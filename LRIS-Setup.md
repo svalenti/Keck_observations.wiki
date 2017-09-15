@@ -8,6 +8,9 @@
 * 600/4000 (blue)
 * 400/8500 (red)
 
+## Diachroic
+* 560
+
 ## Schedules setup:
 SLITMASK1: direct BC=5920 <br>
 SLITMASK2: GOH_LRIS BC=2466 <br>
