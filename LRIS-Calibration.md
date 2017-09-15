@@ -5,6 +5,9 @@
 * Set WAVELEN = 7770
 * Want Ne 5852 @ x = 420 (approximately)
 
+## Limiting CCD Window
+* In Xpose --> CMD --> Window CCD readout longslit
+
 ## Arcs
 * Use Hg, Ne, Ar, Cd, Zn, Kr, Xe lamps
 * Take 2 arcs at 3 seconds
