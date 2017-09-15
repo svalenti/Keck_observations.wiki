@@ -1,9 +1,3 @@
-## Wavelength calibration lamps (arcs):
-* Hg, Ne, Cd, Ar, Zn, Kr, Xe
-
-## Flat lamps:
-* flamp1 and flamp2
-
 ## Gratings
 * 600/4000 (blue)
 * 400/8500 (red)
