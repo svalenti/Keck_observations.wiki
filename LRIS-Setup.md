@@ -1,6 +1,6 @@
-## Gratings
-* 600/4000 (blue)
-* 400/8500 (red)
+## Gratings/Grism
+* 600/4000 (blue; Grating)
+* 400/8500 (red; Grism)
 
 ## Central Wavelength
 * 7770 (red; Wavelen)
