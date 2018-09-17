@@ -5,8 +5,9 @@
 * Set WAVELEN = 7770
 * Want Ne 5852 @ x = 420 (approximately)
 
-## Limiting CCD Window
-* In Xpose --> CMD --> Window CCD readout longslit
+## Limiting CCD Window 
+* Red side: In Xpose --> CMD --> Window CCD readout longslit
+* Blue side: In Xpose --> CMD --> Window full frame mosaic (1x1)
 
 ## Arcs
 * Use Hg, Ne, Ar, Cd, Zn, Kr, Xe lamps
@@ -15,6 +16,6 @@
 
 ## Flats
 * Dome Flats
-* Take 10 blues flats at 150 seconds
-* Take 10 red flats at 35 seconds
+* Take 10 blues flats at 150 seconds (yields a peak of ~5000 counts)
+* Take 10 red flats at 35 seconds (yields a peak of ~ 55500 counts)
 * If possible take a set of flats for each slit you may use
