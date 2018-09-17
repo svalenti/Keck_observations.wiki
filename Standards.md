@@ -18,5 +18,7 @@ Courtesy of Melissa Graham<table>
 <td>BD262606 (red)</td><td>14 49 02.350</td><td>+25 42 09.10</td><td>20 s</td><td>V~9.7</td><td>red standard </td 
 </tr><tr> 
 <td>BD+33d2642 </td><td>15 51 59.86</td><td>+32 56 54.8</td><td>30 s</td><td>V~10.81</td><td>B2IV </td 
+</tr></tr><tr> 
+<td>Feige 110 </td><td>23 19 58.39</td><td>-05d 09 55.8</td><td>60 s</td><td>V~11.83</td><td>DOp </td 
 </tr>
 </table>
