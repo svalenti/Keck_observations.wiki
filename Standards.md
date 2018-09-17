@@ -16,5 +16,7 @@ Courtesy of Melissa Graham<table>
 <td>HZ44 (blue)</td><td>13 23 35.260</td><td>+36 07 59.50</td><td>60 s</td><td>V~11.7</td><td>blue standard </td>
 </tr><tr> 
 <td>BD262606 (red)</td><td>14 49 02.350</td><td>+25 42 09.10</td><td>20 s</td><td>V~9.7</td><td>red standard </td 
+</tr><tr> 
+<td>BD+33d2642 </td><td>15 51 59.86</td><td>+32 56 54.8</td><td>30 s</td><td>V~10.81</td><td>B2IV </td 
 </tr>
 </table>
