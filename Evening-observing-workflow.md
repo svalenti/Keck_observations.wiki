@@ -4,5 +4,7 @@
 * Update the exposure time on the blue side and HIT SET
 * Update the exposure time on the red side and HIT SET
 * When O.A. is guiding, start exposure
-* You can right click on the TA image and save it as a fits file. Feel free to mess with the contract and JSKY values before you save
+* Right click on the TA image and save it as a fits file. 
+    * Files save to /s/nightly1/YY/MM/DD/lrisslit_\<UTtime\>
+    * copy over to night directory (listed in PIG on iris control0 desktop)
 * Record in log sheet 
