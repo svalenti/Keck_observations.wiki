@@ -14,3 +14,7 @@
 
 ## Changing slit
 * When you change the slit the OA has to reacquire guiding.
+
+## Readout times (don't forget to include in your schedule)
+* 127s for red side
+* 42s for blue side
