@@ -19,6 +19,9 @@ A few extra notes:
          - Turn on arc lamps
          - in analysis, if using the old IRAF script, you will see a cross-dispersion plot that looks like a box. The top of the box is the illuminated part of the detector, you want to identify the chip gap and select a region on both sides.
 
+     * For long-slit focus, we can use a new focus GUI:
+         - LRIS Utilities --> New Focus GUI
+         - Follow the steps on the GUI
 * Check/Set readout windowing 
     * red XPOSE: CMD --> CCD Window long slit 
     * blue XPOSE: CMD --> Window full frame mosaic (1x1)
