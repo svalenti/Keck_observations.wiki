@@ -18,3 +18,9 @@
 ## Readout times (don't forget to include in your schedule)
 * 127s for red side
 * 42s for blue side
+
+## DEIMOS
+* Central wavelengths are continuous, I propose we put the central wavelength at 6925: this gives us wavelength coverage from 4320A - 9530A
+* The sensitivity of the detector is really optimized for 5500-8500 and at these wavelengths it is comparable to LRIS. However, shortward of 5500, the throughput is lower, if that is really important to us then we should increase the exposure time from what we did on LRIS
+* We should get two exposures, ideally 3 per target to minimize cosmic rays
+* We can push to 15 deg twilight in the morning before switching to our standards
