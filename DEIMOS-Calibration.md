@@ -1,5 +1,8 @@
-GG455 Blocking Filter   
-600zd grating
+# Set-up
+---------------
+* Filter: GG455 Blocking Filter   
+* Grating: 600zd   
+* Central wavelength: 6925
 
 # Arcs
 --------------
