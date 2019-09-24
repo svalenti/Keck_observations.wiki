@@ -2,7 +2,13 @@
 ---------------
 * Filter: GG455 Blocking Filter   
 * Grating: 600zd   
-* Central wavelength: 6925  #Consider making this redder so redshifted Ha isn't cut?
+* Central wavelength: 7000
+
+# Focus
+-------------
+* Do focus calibration and analysis
+* Set filter to R (this is what the focus is done in)
+* Set focus value while filter is R. DEIMOS automatically changes the focus when different filters are used (you don't have to worry about this)
 
 # Arcs
 --------------
@@ -14,3 +20,4 @@
 # Flats
 -------------
 * Dome Flats - 3x4s
+* If you want to use a different slit make sure flats and arcs are not saturated or too weak in that slit
