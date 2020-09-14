@@ -10,7 +10,7 @@
 * Record in log sheet 
 
 ## Transfer the data to dark
-* Install telnet on your computer
+* Go to Keck data directory on dark
 * Type: 
 ```
 telnet 128.171.99.33 259
@@ -53,4 +53,4 @@ ka0#hoku (replace # with the account number)
 ```
 mget *.fits
 ```
-to download all the fits files to your local computer and then transfer them to dark
+to download all the fits files to to dark data directory
