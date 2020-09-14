@@ -43,7 +43,7 @@ Connection closed by foreign host.
 ```
 sftp lris#@puhala.keck.hawaii.edu
 ```
-where number is in the Account column on the schedule page: https://www2.keck.hawaii.edu/observing/keckSchedule/keckSchedule.php
+where # is in the Account column on the schedule page: https://www2.keck.hawaii.edu/observing/keckSchedule/keckSchedule.php
 * Enter password:
 ```
 ka0#hoku (replace # with the account number)
