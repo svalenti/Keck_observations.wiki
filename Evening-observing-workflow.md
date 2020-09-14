@@ -44,7 +44,7 @@ where number is in the Account column on the schedule page: https://www2.keck.ha
 ```
 ka08hoku
 ```
-* cd /s/sdata243/lris#/2020sep14 (go the data directory)
+* cd /s/sdata243/lris#/2020sep14 (go to the data directory)
 * run
 ```
 mget *.fits
