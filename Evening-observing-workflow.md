@@ -42,7 +42,7 @@ sftp lris#@puhala.keck.hawaii.edu
 where number is in the Account column on the schedule page: https://www2.keck.hawaii.edu/observing/keckSchedule/keckSchedule.php
 * Enter password:
 ```
-ka08hoku
+ka0#hoku (replace # with the account number)
 ```
 * cd /s/sdata243/lris#/2020sep14 (go to the data directory)
 * run
