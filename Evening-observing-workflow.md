@@ -34,7 +34,11 @@ Choose:
 (3) Specific Sign-on
 Enter your choice: 
 ```
-Type 1 and enter
+Type 1 and enter, and you can see:
+```
+User authorized for standard services (5 rules)
+Connection closed by foreign host.
+```
 * Type
 ```
 sftp lris#@puhala.keck.hawaii.edu
