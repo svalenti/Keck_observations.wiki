@@ -8,3 +8,45 @@
     * Files save to /s/nightly1/YY/MM/DD/lrisslit_\<UTtime\>
     * copy over to night directory (listed in PIG on iris control0 desktop)
 * Record in log sheet 
+
+## Transfer the data to dark
+* Install telnet on your computer
+* Type: 
+```
+telnet 128.171.99.33 259
+```
+in your terminal
+* Type in User and password
+```
+User: sshuser
+password: Nu12fst
+```
+* Then you can see:
+```
+User sshuser authenticated by FireWall-1 authentication
+
+Choose:
+
+(1) Standard Sign-on
+
+(2) Sign-off
+
+(3) Specific Sign-on
+Enter your choice: 
+```
+Type 1 and enter
+* Type
+```
+sftp lris#@puhala.keck.hawaii.edu
+```
+where number is in the Account column on the schedule page: https://www2.keck.hawaii.edu/observing/keckSchedule/keckSchedule.php
+* Enter password:
+```
+ka08hoku
+```
+* cd /s/sdata243/lris#/2020sep14 (go the data directory)
+* run
+```
+mget *.fits
+```
+to download all the fits files to your local computer and then transfer them to dark
