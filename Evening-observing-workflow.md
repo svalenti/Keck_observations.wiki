@@ -10,7 +10,7 @@
 * Record in log sheet 
 
 ## Transfer the data to dark
-* Go to Keck data directory on dark
+* Go to the Keck data directory for that night on dark
 * Type: 
 ```
 telnet 128.171.99.33 259
