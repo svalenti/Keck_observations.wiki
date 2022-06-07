@@ -17,6 +17,8 @@
 * Cd Zn Hg      3s blue side
 * Cd Zn         12s blue side
 
+* Update: We should do arcs with all lamps on. 2x1s and 2x3s
+
 # Flats
 -------------
 * Dome Flats - 3x4s
