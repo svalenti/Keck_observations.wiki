@@ -19,7 +19,7 @@ in your terminal
 * Type in User and password
 ```
 User: sshuser
-password: $ecureME
+password: #E5j"SM%
 ```
 * Then you can see:
 ```
