@@ -11,7 +11,7 @@ put all data and calibration data in a directory. cd to that directory.
 
 Start idl
 `.compile lpipe`
-`run lpipe`
+run `lpipe`
 
 Pipeline is good but sometimes misses the object. Look at spectra and if the spectrum was missed, then change the aperture for that object
 
