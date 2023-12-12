@@ -17,5 +17,5 @@
 ## Flats
 * Dome Flats
 * Take 10 blues flats at 150 seconds (yields a peak of ~5000 counts)
-* Take 10 red flats at 35 seconds (yields a peak of ~ 55500 counts)
+* Take 10 red flats at 35 seconds (yields a peak of ~ 55500 counts) [probably increase the exposure time to 45 -- 50 seconds]
 * If possible take a set of flats for each slit you may use
