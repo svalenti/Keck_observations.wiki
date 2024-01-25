@@ -14,4 +14,4 @@ Bright objects for 2/5/2024 night (check following page on DLT40 and recent obje
 2023vog \
 2023plg \
 2024fa \
-2024ws \
+2024ws
