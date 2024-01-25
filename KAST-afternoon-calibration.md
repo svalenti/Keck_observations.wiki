@@ -6,7 +6,7 @@ Bright objects for 2/5/2024 night (check following page on DLT40 and recent obje
 2024uj \
 2023ixf \
 2023ufx \
-2023fyq \
+2023fyq (probably too faint) \
 2023mut \
 2023qxm \
 2023vyl \
