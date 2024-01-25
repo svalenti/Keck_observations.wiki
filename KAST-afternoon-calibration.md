@@ -7,3 +7,11 @@ Bright objects for 2/5/2024 night (check following page on DLT40 and recent obje
 2023ixf
 2023ufx
 2023fyq
+2023mut
+2023qxm
+2023vyl
+23tpl (maybe, it's in the center of the galaxy)
+2023vog
+2023plg
+2024fa
+2024ws
