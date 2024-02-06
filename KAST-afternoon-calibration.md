@@ -87,3 +87,17 @@ motor control for imaging polarimetry
 - focus: set decker and slit to smallest values
 - exp time to 2s for 10% super blue, or 10s for regular blue lamp
 - red side focus starting at -8 
+
+- switching between setups
+- action -> pending all
+
+- flatfields and biases for polarimetry
+- upper filter: filter
+- igetter pol=4 side=red n=1 (4 polarizations on red side one exposure)
+- need 5 flats in each filter (lower filter)
+- turn on blue lamp for V filter, red lamp for R and I
+- 1s exposure for blue lamp
+- 90s exposure for red lamp R
+- 6s exposure for red lamp I
+- ~25,000 counts for exposure
+
