@@ -1,39 +1,23 @@
 This page is for Kast calibration and setup
 
-Bright objects for 2/5/2024 night (check following page on DLT40 and recent object list from SNEX from the past month): \
-*2023zcu \
-*2024gy \
-2024uj \
-*2023ixf \
-*2023ufx \
-2023fyq (probably too faint) \
-2023mut \
-2023qxm \
-2023vyl \
-23tpl (maybe, it's in the center of the galaxy) \
-2023vog \
-*2023plg \
-2024fa \
-2024ws \
-
-* = higher priority (DLT40-adjacent or currently in prep)
+Bright objects: <20mag (check following page on DLT40 and recent object list from SNEX from the past month):
 
 1) Start up software on VNCs (6 total: blue, red, guider, 3 spares)
 2) 2nd level: set observer name
 3) 1st level: set object name
-- Record
+- Don't record for throwaway tests (testing window size, exposure times, lamp brightness)
 - Observation number: start at 100 or 1000
 - Read speed: slow
 - Binning: 1x1
-- Make sure shutter's open
+- Make sure shutter's open (except for biases)
 - num row, num column, starting row, starting column
-- Determine window size based on first time detection
-- Exposure time
+- Determine window size based on first test
+- for spectra:
+- 2120 340 1220 463
 - Blue coverage set up from the beginning, can't change
+- Blue side can be referenced for all future nights
 
-- Blue side will be set for all future nights
-
-- Red side: sline lamps and flat field lamps
+- Red side GUI: sline lamps and flat field lamps
 - Red coverage can be changed
 - Red tilt: 4753-> 5000-11500
 
@@ -57,3 +41,49 @@ Bright objects for 2/5/2024 night (check following page on DLT40 and recent obje
 13.28
 - More strict with red side
 - Can't remove points, so if there's a bad point, quit and restart kastfocusp
+- Red side: either take spatial (X) or average (X+Y)
+- For high res, might want to just take spatial 
+- save setup: none -> save setup -> save as -> /home/user/observers/hoang
+
+- testing arcs: make sure the ends of the arc lines aren't cut off
+- red side < 30,000 counts (because brightness no longer linearly proportional to counts)
+
+- multiple exposures: left-click, xterm to open up terminal
+- igetblue 2
+- igetred 2
+- 20s blue, 3s red
+
+- GUI 3: diagmirror
+- 2: all light to guide camera (good for arc), none to kast
+- flat fields: need in position 3 or 4
+
+- turn off arc lamps
+- sup_blue dimmer lamp for spectra
+- brighter for high res (100%)
+- start at 25% for low res to check counts, then scale up 
+- check brightness of flats to adjust exposure times/lamp level
+- usually 11 of each side
+
+- biases shared between low and high res
+- set exposure time to 0.0s
+- take 5 of each
+
+motor control for imaging polarimetry
+- decker: open
+- slit: open
+- lower filter: V
+- waveplate: in (0.0)
+- dichroic: clear (prevent splitting light that produces wobbling)
+- all light going to the red side
+- grating: mirror
+- grating tilt: 8800
+- blue lamp on for focusing in the V band
+- windowing shared between observers, should note down window setup
+
+-imaging polarimetry
+- 350 410 2020 424
+
+- to manually change, #### #### #### #### (must input all 4 window inputs)
+- focus: set decker and slit to smallest values
+- exp time to 2s for 10% super blue, or 10s for regular blue lamp
+- red side focus starting at -8 
