@@ -8,17 +8,17 @@ Set up
 3. 1st level: set object name
 
 
-- Don't record for throwaway tests (testing window size, exposure times, lamp brightness)
-- Observation number: start at 100 or 1000
-- Read speed: slow
-- Binning: 1x1
-- Make sure shutter's open (except when taking biases)
+* Don't record for throwaway tests (testing window size, exposure times, lamp brightness)
+* Observation number: start at 100 or 1000
+* Read speed: slow
+* Binning: 1x1
+* Make sure shutter's open (except when taking biases)
+* Blue coverage set up from the beginning, can't change
+** Can be referenced for all future nights
 
-- Determine window size based on first test
-- For spectra:
-- 2120 340 1220 463 (num row, num column, starting row, starting column)
-- Blue coverage set up from the beginning, can't change
-- Blue side can be referenced for all future nights
+Determine window size based on first test
+* For spectra:
+** 2120 340 1220 463 (num row, num column, starting row, starting column)
 
 - Red side GUI: sline lamps and flat field lamps
 - Red coverage can be changed
