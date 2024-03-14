@@ -14,7 +14,7 @@ Set up
 * Binning: 1x1
 * Make sure shutter's open (except when taking biases)
 * Blue coverage set up from the beginning, can't change
-** Can be referenced for all future nights
+* * Can be referenced for all future nights
 
 Determine window size based on first test
 * For spectra:
