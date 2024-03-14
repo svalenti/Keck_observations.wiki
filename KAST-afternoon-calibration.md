@@ -15,18 +15,20 @@ Set up
 * Make sure shutter's open (except when taking biases)
 * Blue coverage set up from the beginning, can't change
   * Can be referenced for all future nights
+* Red coverage can be changed
 
 Determine window size based on first test
 * For spectra:
-** 2120 340 1220 463 (num row, num column, starting row, starting column)
+  * 2120 340 1220 463 (num row, num column, starting row, starting column)
 
-- Red side GUI: sline lamps and flat field lamps
-- Red coverage can be changed
-- Red tilt: 4753-> 5000-11500
+Red side GUI
+* sline lamps and flat field lamps
+* Red coverage can be changed
+* Red tilt: 4753-> 5000-11500
 
-- Hit r to get row cut on blue side
-- HIt c to get column cut on red side
-- 4358: strongest Hg line
+* Hit r to get row cut on blue side
+* Hit c to get column cut on red side
+* 4358: strongest Hg line
 
 - Check wavelength coverage (slit width minimum, blue 20s, red 3s throwaway exposures to check all lines are there)
 - Then focus
