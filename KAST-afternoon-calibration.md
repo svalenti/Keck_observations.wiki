@@ -3,9 +3,9 @@ This page is for Kast calibration and setup
 Bright objects: <19-20 mag (check following page on DLT40 and recent object list from SNEX from the past month):
 
 Set up
-1) Start up software on VNCs (6 total: blue, red, guider, 3 spares)
-2) 2nd level: set observer name
-3) 1st level: set object name
+1. Start up software on VNCs (6 total: blue, red, guider, 3 spares)
+2. 2nd level: set observer name
+3. 1st level: set object name
 
 
 - Don't record for throwaway tests (testing window size, exposure times, lamp brightness)
@@ -16,7 +16,7 @@ Set up
 
 - Determine window size based on first test
 - For spectra:
--- 2120 340 1220 463 (num row, num column, starting row, starting column)
+- 2120 340 1220 463 (num row, num column, starting row, starting column)
 - Blue coverage set up from the beginning, can't change
 - Blue side can be referenced for all future nights
 
