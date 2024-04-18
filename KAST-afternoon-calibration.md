@@ -8,7 +8,8 @@ Bright objects: <19-20 mag (check following page on DLT40 and recent object list
 <tr><td>15</td><td>2x 600</td></tr>  
 <tr><td>16</td><td>2x 900</td></tr>  
 <tr><td>17</td><td>2x 1200</td></tr>  
-<tr><td>18</td><td>4x 1200</td></tr>
+<tr><td>18</td><td>3x 1200</td></tr>
+<tr><td>19</td><td>4x 1200</td></tr>
 </table>
 
 Set up
