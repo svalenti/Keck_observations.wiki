@@ -11,18 +11,23 @@ Bright objects: <19-20 mag (check following page on DLT40 and recent object list
 <tr><td>18</td><td>3x 1200</td></tr>
 <tr><td>19</td><td>4x 1200</td></tr>
 </table>
+* These are only suggested exposure times for good weather and may need to adjusted based on the seeing
 
-Set up
-1. Start up software on VNCs (6 total: blue, red, guider, 3 spares)
-2. 2nd level: set observer name
-3. 1st level: set object name
+Set up remote observing https://github.com/bpholden/lickRemoteObserving
+
+Request VPN configuration files ~2 days before the start of afternoon calibrations (up to 3 files).
+
+* Start up software on VNCs (6 total: blue, red, guider, 3 spares)
+* 2nd level: set observer name
+
+* If recording, 1st level: set object name
 
 
-* Don't record for throwaway tests (testing window size, exposure times, lamp brightness)
-* Observation number: start at 100 or 1000
+* Don't record for any throwaway tests (testing window size, exposure times, lamp brightness)
+* Observation number: start at 1000
 * Read speed: slow
 * Binning: 1x1
-* Make sure shutter's open (except when taking biases)
+* Make sure the shutter's open (except when taking biases)
 * Blue coverage set up from the beginning, can't change
   * Can be referenced for all future nights
 * Red coverage can be changed
@@ -30,26 +35,33 @@ Set up
 Determine window size based on first test
 * For spectra:
   * 2120 340 1220 463 (num row, num column, starting row, starting column)
+* For imaging polarimetry:
+  * 350 410 2020 424
 
 Red side GUI
 * sline lamps and flat field lamps
 * Red coverage can be changed
-* Red tilt: 4753-> 5000-11500
+* Red tilt of 4753 typically gives a range from 5000-11500
 
 * Hit r to get row cut on blue side
 * Hit c to get column cut on red side
 * 4358: strongest Hg line
 
-- Check wavelength coverage (slit width minimum, blue 20s, red 3s throwaway exposures to check all lines are there)
-- Then focus
-- Then take arcs
-- Right click on 3rd or spare control
-- IDL
-- kastfocusp
-- only choose points/lines along horizontal trace, not vertical (ghosts) (just one time)
-- want single peaks, astigmatism fine (stretching)
-- then move collimator up or down (by 3mm), start exposure, update IDL
-- (3 or 4 going up, 3 or 4 going down)
+General flow:
+* Load previous setup
+  * In blue VNC kast motor control, click "none" -> hoang -> recent lowres setup -> actions -> apply pending
+* Check wavelength coverage (slit width: minimum, blue 20s, red 3s unrecord exposures just to check if all lines are there)
+* Focus blue and red sides separately
+* Take arcs
+
+Focus
+* Right-click on 3rd VNC or spare control
+* Select IDL
+* type kastfocusp and choose r/b
+* only choose points/lines along horizontal trace, not vertical (ghosts) (just one time)
+* want single peaks, astigmatism fine (stretching)
+* then move collimator up or down (by 3mm), start new exposure, update IDL
+* take enough exposures to ensure a nice spatial minimum (3 or 4 going up, 3 or 4 going down)
 
 - For 2nd setup: low and high res need 2 separate focuses (and polarimetry) for red side, blue side just re-use same focus (since there's only one setup)
 - Blue side: just take focus from Y FWHM fit, since astigmatism from X throws off the focus
@@ -95,8 +107,7 @@ motor control for imaging polarimetry
 - blue lamp on for focusing in the V band
 - windowing shared between observers, should note down window setup
 
--imaging polarimetry
-- 350 410 2020 424
+
 
 - to manually change, #### #### #### #### (must input all 4 window inputs)
 - focus: set decker and slit to smallest values
