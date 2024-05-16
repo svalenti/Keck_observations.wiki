@@ -32,7 +32,7 @@ These are only suggested exposure times for good weather and may need to adjuste
 3. Close any GUI's from the previous night using built-in functions
 4. Wait for back-end programs to shut down
 5. On blue side VNC, left-click and select the 2nd option (Remote Observation Startup)
-  * Rearrange windows so they're all visible
+   a. Rearrange windows so they're all visible
 6. For both blue and red side on the 2nd level, set observer name(s)
 7. Load previous setup in blue VNC kast motor control
   * Click "none" -> hoang -> recent lowres setup -> actions -> apply pending
