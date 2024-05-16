@@ -35,6 +35,7 @@ These are only suggested exposure times for good weather and may need to adjuste
 6. Rearrange windows so they're all visible
 7. For both blue and red side on the 2nd level, set observer name(s)
 8. Load previous setup in blue VNC kast motor control (click "none" -> hoang -> recent lowres setup -> actions -> apply pending)
+
 General notes:
 * Don't record for any throwaway tests (testing window size, exposure times, lamp brightness)
 * Observation number: start at 1001
