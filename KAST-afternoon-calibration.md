@@ -21,12 +21,19 @@ These are only suggested exposure times for good weather and may need to adjuste
 * https://mthamilton.ucolick.org/techdocs/remoteObs/homeobserving/intro/
 * Set up remote observing https://github.com/bpholden/lickRemoteObserving
 * Request VPN configuration files ~2 days before the start of afternoon calibrations (up to 3 files)
+  * lick-home-obs@ucolick.org
 * Also send starlist to the support astronomers (unless we find a way to upload it ourselves)
 * Test your connection before afternoon calibrations
+  * Note: electronics are shut down from 10am to midday. Wait until afternoon to test
 
+## Pre-calibration setup
 * Start up software on VNCs (6 total: blue, red, guider, 3 spares)
-* 2nd level: set observer name
-
+* When the OA or SA give the go-ahead, fill out the observer contact info
+* Close any GUI's from the previous night using built-in functions
+* Wait for back-end programs to shut down
+* On blue side VNC, left-click and select the 2nd option (Remote Observation Startup)
+  * Rearrange windows so they're all visible
+* For both blue and red side on the 2nd level, set observer name(s)
 * Don't record for any throwaway tests (testing window size, exposure times, lamp brightness)
 * Observation number: start at 1000
 * Read speed: slow
@@ -36,10 +43,10 @@ These are only suggested exposure times for good weather and may need to adjuste
   * Can be referenced for all future nights
 * Red coverage can be changed
 
-Determine window size based on first test
-* For spectra:
+## Determine window size
+* For spectra try:
   * 2120 340 1220 463 (num row, num column, starting row, starting column)
-* For imaging polarimetry:
+* For imaging polarimetry try:
   * 350 410 2020 424
 
 Red side GUI
