@@ -1,7 +1,6 @@
 This page is for Kast calibration and setup
 
 # Scheduling
-----------------
 * Look for bright objects: <19-20 mag
 * Check following page on DLT40
 * Also search for recent objects from SNEX from the past month
