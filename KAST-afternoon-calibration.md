@@ -27,13 +27,13 @@ These are only suggested exposure times for good weather and may need to adjuste
   * Note: electronics are shut down from 10am to midday. Wait until afternoon to test
 
 ## Pre-calibration setup
-* Start up software on VNCs (6 total: blue, red, guider, 3 spares)
-* When the OA or SA give the go-ahead, fill out the observer contact info
-* Close any GUI's from the previous night using built-in functions
-* Wait for back-end programs to shut down
-* On blue side VNC, left-click and select the 2nd option (Remote Observation Startup)
+1. Start up software on VNCs (6 total: blue, red, guider, 3 spares)
+2. When the OA or SA give the go-ahead, fill out the observer contact info
+3. Close any GUI's from the previous night using built-in functions
+4. Wait for back-end programs to shut down
+5. On blue side VNC, left-click and select the 2nd option (Remote Observation Startup)
   * Rearrange windows so they're all visible
-* For both blue and red side on the 2nd level, set observer name(s)
+6. For both blue and red side on the 2nd level, set observer name(s)
 * Don't record for any throwaway tests (testing window size, exposure times, lamp brightness)
 * Observation number: start at 1000
 * Read speed: slow
@@ -58,10 +58,10 @@ Red side GUI
 * Hit c to get column cut on red side
 * 4358: strongest Hg line
 
-General flow:
+
 * Load previous setup
   * In blue VNC kast motor control, click "none" -> hoang -> recent lowres setup -> actions -> apply pending
-* Check wavelength coverage (slit width: minimum, blue 20s, red 3s unrecord exposures just to check if all lines are there)
+* Check wavelength coverage (slit width: minimum. Blue side 20s, red side 3s unrecord exposures just to check if all lines are there)
 * Focus blue and red sides separately
 * Take arcs
 
