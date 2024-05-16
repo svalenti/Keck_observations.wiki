@@ -1,6 +1,10 @@
 This page is for Kast calibration and setup
 
-Bright objects: <19-20 mag (check following page on DLT40 and recent object list from SNEX from the past month):
+# Scheduling
+----------------
+* Look for bright objects: <19-20 mag
+* Check following page on DLT40
+* Also search for recent objects from SNEX from the past month
 
 <table>
 <tr><th colspan=2>Point Sources </th></tr>
@@ -13,15 +17,11 @@ Bright objects: <19-20 mag (check following page on DLT40 and recent object list
 </table>
 * These are only suggested exposure times for good weather and may need to adjusted based on the seeing
 
-Set up remote observing https://github.com/bpholden/lickRemoteObserving
-
-Request VPN configuration files ~2 days before the start of afternoon calibrations (up to 3 files).
+* Set up remote observing https://github.com/bpholden/lickRemoteObserving
+* Request VPN configuration files ~2 days before the start of afternoon calibrations (up to 3 files).
 
 * Start up software on VNCs (6 total: blue, red, guider, 3 spares)
 * 2nd level: set observer name
-
-* If recording, 1st level: set object name
-
 
 * Don't record for any throwaway tests (testing window size, exposure times, lamp brightness)
 * Observation number: start at 1000
@@ -54,7 +54,7 @@ General flow:
 * Focus blue and red sides separately
 * Take arcs
 
-Focus
+Focus (unrecorded)
 * Right-click on 3rd VNC or spare control
 * Select IDL
 * type kastfocusp and choose r/b
