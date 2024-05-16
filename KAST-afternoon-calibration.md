@@ -1,5 +1,6 @@
 This page is for Kast calibration and setup
 
+## Before the night
 # Scheduling
 * Look for bright objects: <19-20 mag
 * Check following page on DLT40
@@ -14,8 +15,9 @@ This page is for Kast calibration and setup
 <tr><td>18</td><td>3x 1200</td></tr>
 <tr><td>19</td><td>4x 1200</td></tr>
 </table>
-* These are only suggested exposure times for good weather and may need to adjusted based on the seeing
+These are only suggested exposure times for good weather and may need to adjusted based on the seeing
 
+#
 * Set up remote observing https://github.com/bpholden/lickRemoteObserving
 * Request VPN configuration files ~2 days before the start of afternoon calibrations (up to 3 files).
 
