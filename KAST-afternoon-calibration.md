@@ -26,7 +26,7 @@ These are only suggested exposure times for good weather and may need to adjuste
 * Test your connection before afternoon calibrations
   * Note: electronics are shut down from 10am to midday. Wait until afternoon to test
 
-## Pre-calibration setup
+# Pre-calibration setup
 1. Start up software on VNCs (6 total: blue, red, guider, 3 spares)
 2. When the OA or SA give the go-ahead, fill out the observer contact info
 3. Close any GUI's from the previous night using built-in functions
@@ -35,8 +35,11 @@ These are only suggested exposure times for good weather and may need to adjuste
 6. Rearrange windows so they're all visible
 7. For both blue and red side on the 2nd level, set observer name(s)
 8. Load previous setup in blue VNC kast motor control (click "none" -> hoang -> recent lowres setup -> actions -> apply pending)
+* Dichroic d57
+* Blue grism 452/3306
+* Red grating 300/7500
 
-General notes:
+## General notes:
 * Don't record for any throwaway tests (testing window size, exposure times, lamp brightness)
 * Observation number: start at 1001
 * Read speed: slow
@@ -45,12 +48,23 @@ General notes:
 * Blue coverage set up from the beginning, can't change
   * Can be referenced for all future nights
 * Red coverage can be changed
+* Recommended counts
+  * Red: 20,000-30,000
+  * Blue: 20,000-40,000
 
 ## Determine window size
-* For spectra try:
-  * 2120 340 1220 463 (num row, num column, starting row, starting column)
+* num row, num column, starting row, starting column
+* For spectra first try
+  * Red: 2725 525 675 409
+  * Blue: 350 2048 840 0
 * For imaging polarimetry try:
   * 350 410 2020 424
+* Window size can go up to 2048x2048
+* Red side: expand sline lamp GUI
+* Turn on Hg-Cd and Ne
+  * Wait ~3min for blue to warm up (Hg-Cd) (until timer reaches 116min)
+  * Can first test red side right away (Ne)
+* sdiag
 
 Red side GUI
 * sline lamps and flat field lamps
