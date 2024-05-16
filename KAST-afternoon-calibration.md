@@ -32,10 +32,10 @@ These are only suggested exposure times for good weather and may need to adjuste
 3. Close any GUI's from the previous night using built-in functions
 4. Wait for back-end programs to shut down
 5. On blue side VNC, left-click and select the 2nd option (Remote Observation Startup)
-   a. Rearrange windows so they're all visible
-6. For both blue and red side on the 2nd level, set observer name(s)
-7. Load previous setup in blue VNC kast motor control
-  * Click "none" -> hoang -> recent lowres setup -> actions -> apply pending
+6. Rearrange windows so they're all visible
+7. For both blue and red side on the 2nd level, set observer name(s)
+8. Load previous setup in blue VNC kast motor control (click "none" -> hoang -> recent lowres setup -> actions -> apply pending)
+General notes:
 * Don't record for any throwaway tests (testing window size, exposure times, lamp brightness)
 * Observation number: start at 1001
 * Read speed: slow
@@ -138,4 +138,3 @@ motor control for imaging polarimetry
 - 90s exposure for red lamp R
 - 6s exposure for red lamp I
 - ~25,000 counts for exposure
-
