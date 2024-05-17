@@ -38,6 +38,7 @@ These are only suggested exposure times for good weather and may need to adjuste
 * Dichroic d57
 * Blue grism 452/3306
 * Red grating 300/7500
+* Blue side 15.65mm shift (inform OA)
 
 ## General notes:
 * Don't record for any throwaway tests (testing window size, exposure times, lamp brightness)
@@ -51,6 +52,7 @@ These are only suggested exposure times for good weather and may need to adjuste
 * Recommended counts
   * Red: 20,000-30,000
   * Blue: 20,000-40,000
+* Red tilt of 4753 typically gives a range from 5000-11500
 
 ## Determine window size
 * num row, num column, starting row, starting column
@@ -64,63 +66,71 @@ These are only suggested exposure times for good weather and may need to adjuste
 * Turn on Hg-Cd and Ne
   * Wait ~3min for blue to warm up (Hg-Cd) (until timer reaches 116min)
   * Can first test red side right away (Ne)
-* sdiag
-
-Red side GUI
-* sline lamps and flat field lamps
-* Red coverage can be changed
-* Red tilt of 4753 typically gives a range from 5000-11500
-
+* sdiagmirror position 2 (guider VNC)
+* Set slit width to the smallest value
+* diagmirror position 
+* Blue side 20s, red side 3s unrecord exposures
+* Compare lines
+  * In one of the spare VNCs, open the website -> instrument -> calibration lamp spectra
 * Hit r to get row cut on blue side
 * Hit c to get column cut on red side
-* 4358: strongest Hg line
+* 4358: strongest Hg line, should show up on both the blue and ride side (red end of blue, blue end of red)
 
-
-
-* Check wavelength coverage (slit width: minimum. Blue side 20s, red side 3s unrecord exposures just to check if all lines are there)
-* Focus blue and red sides separately
-* Take arcs
-
-Focus (unrecorded)
-* Right-click on 3rd VNC or spare control
-* Select IDL
-* type kastfocusp and choose r/b
+# Focus (unrecorded)
+1. Right-click on 3rd VNC or spare control
+2. Select IDL
+3. type kastfocusp and choose r/b
 * only choose points/lines along horizontal trace, not vertical (ghosts) (just one time)
 * want single peaks, astigmatism fine (stretching)
-* then move collimator up or down (by 3mm), start new exposure, update IDL
+* move collimator up or down (by 3mm), start new exposure, update IDL
 * take enough exposures to ensure a nice spatial minimum (3 or 4 going up, 3 or 4 going down)
+* Blue side: just take focus from Y FWHM fit, since astigmatism from X throws off the focus
+* Red side: either take spatial (X) or average (between X and Y)
+* Be more strict with the red side since there are so many lines
+* Can't remove points so if there's a bad point, quit and restart kastfocusp
 
-- For 2nd setup: low and high res need 2 separate focuses (and polarimetry) for red side, blue side just re-use same focus (since there's only one setup)
-- Blue side: just take focus from Y FWHM fit, since astigmatism from X throws off the focus
-13.28
-- More strict with red side
-- Can't remove points, so if there's a bad point, quit and restart kastfocusp
-- Red side: either take spatial (X) or average (X+Y)
-- For high res, might want to just take spatial 
-- save setup: none -> save setup -> save as -> /home/user/observers/hoang
+* If you want a 2nd setup: low and high res need 2 separate focuses for red side, blue side just re-use same focus (since there's only one setup)
+  * For high res, might want to just take spatial 
+* After finishing focus, update the motor control with collimator positions
+* none -> save setup -> save as -> /home/user/observers/hoang
 
-- testing arcs: make sure the ends of the arc lines aren't cut off
-- red side < 30,000 counts (because brightness no longer linearly proportional to counts)
-
-- multiple exposures: left-click, xterm to open up terminal
-- igetblue 2
-- igetred 2
-- 20s blue, 3s red
+# Arcs
+* Slit: 0.5"
+* Lamps: Hg-Cd, Ar, Ne
+* Blue 20s
+* Red 3s
+* diagmirror position 2
+* Unrecorded test first
+  * Check counts (scroll up for recommended counts)
+  * Make sure the ends of the arc lines aren't cut off
+* If everything looks good, record and take multiple exposures
+  * left-click -> xterm to open up terminal
+  * igetblue 3
+  * igetred 3
 
 - GUI 3: diagmirror
 - 2: all light to guide camera (good for arc), none to kast
 - flat fields: need in position 3 or 4
 
-- turn off arc lamps
-- sup_blue dimmer lamp for spectra
-- brighter for high res (100%)
-- start at 25% for low res to check counts, then scale up 
-- check brightness of flats to adjust exposure times/lamp level
-- usually 11 of each side
+# Flats
+* turn off arc lamps
+* slit -> 2"
+* sdiagmir -> 4
+* unrecorded test
+* Blue side: sup_blue dimmer lamp
+  * brighter for high res (100%)
+  * start at level 80 for 14s, check counts
+  * want max ~40,000 counts
+* Red side: normal blue lamp, try 8.5s exposure
+* check brightness of flats to adjust exposure times/lamp level
+* record 11 exposures for each side
 
-- biases shared between low and high res
-- set exposure time to 0.0s
-- take 5 of each
+# Biases
+* close shutter
+* name: bias
+* set exposure time to 0.0s
+* take 11 for each side
+* biases are shared between low and high res
 
 motor control for imaging polarimetry
 - decker: open
@@ -134,15 +144,12 @@ motor control for imaging polarimetry
 - blue lamp on for focusing in the V band
 - windowing shared between observers, should note down window setup
 
-
-
 - to manually change, #### #### #### #### (must input all 4 window inputs)
 - focus: set decker and slit to smallest values
 - exp time to 2s for 10% super blue, or 10s for regular blue lamp
 - red side focus starting at -8 
 
-- switching between setups
-- action -> pending all
+- If switching between setups, action -> pending all
 
 - flatfields and biases for polarimetry
 - upper filter: filter
