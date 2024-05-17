@@ -131,7 +131,7 @@ These are only suggested exposure times for good weather and may need to adjuste
 * take 11 for each side
 * biases are shared between low and high res
 
-motor control for imaging polarimetry
+# Imaging polarimetry
 - decker: open
 - slit: open
 - lower filter: V
