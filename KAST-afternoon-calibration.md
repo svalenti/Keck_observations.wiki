@@ -61,7 +61,6 @@ These are only suggested exposure times for good weather and may need to adjuste
   * Blue: 350 2048 840 0
 * For imaging polarimetry try:
   * 350 410 2020 424
-* Window size can go up to 2048x2048
 * Red side: expand sline lamp GUI
 * Turn on Hg-Cd and Ne
   * Wait ~3min for blue to warm up (Hg-Cd) (until timer reaches 116min)
