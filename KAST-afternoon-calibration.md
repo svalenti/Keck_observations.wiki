@@ -96,12 +96,12 @@ These are only suggested exposure times for good weather and may need to adjuste
 # Arcs
 * Slit: 0.5"
 * Lamps: Hg-Cd, Ar, Ne
-* Blue 20s
-* Red 3s
 * sdiagmirror position 2
 * Unrecorded test first
   * Check counts (scroll up for recommended counts)
   * Make sure the ends of the arc lines aren't cut off
+* Blue: 20s
+* Red: 3s
 * If everything looks good, record and take multiple exposures
   * left-click -> xterm to open up terminal
   * igetblue 3
@@ -118,7 +118,7 @@ These are only suggested exposure times for good weather and may need to adjuste
   * want max ~40,000 counts
 * Red side: normal blue lamp, try 8.5s exposure
 * check brightness of flats to adjust exposure times/lamp level
-* record 11 exposures for each side
+* record 11 exposures for each side using the iget commands
 
 # Biases
 1. close shutter
