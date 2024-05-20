@@ -56,6 +56,7 @@ These are only suggested exposure times for good weather and may need to adjuste
 
 ## Determine window size
 * num row, num column, starting row, starting column
+* to manually change: #### #### #### #### (must type all 4 window inputs)
 * For spectra first try
   * Red: 2725 525 675 409
   * Blue: 350 2048 840 0
@@ -78,15 +79,15 @@ These are only suggested exposure times for good weather and may need to adjuste
 # Focus (unrecorded)
 1. Right-click on 3rd VNC or spare control
 2. Select IDL
-3. type kastfocusp and choose r/b
-* only choose points/lines along horizontal trace, not vertical (ghosts) (just one time)
+3. type kastfocusp and choose side (blue first, then red)
+4. only accept points/lines along the spectral trace, not spatial (ghosts)
 * want single peaks, astigmatism fine (stretching)
-* move collimator up or down (by 3mm), start new exposure, update IDL
-* take enough exposures to ensure a nice spatial minimum (3 or 4 going up, 3 or 4 going down)
-* Blue side: just take focus from Y FWHM fit, since astigmatism from X throws off the focus
+* in motor control move collimator up or down (by 3mm, click the little arrow button), start new exposure, update IDL
+* take enough exposures to ensure a nice spatial minimum (suggest 3 or 4 going up, 3 or 4 going down)
+* Blue side: just take focus from Y FWHM fit, since astigmatism in X throws off the focus
 * Red side: either take spatial (X) or average (between X and Y)
 * Be more strict with the red side since there are so many lines
-* Can't remove points so if there's a bad point, quit and restart kastfocusp
+* Can't remove points so if you accidentally accept a bad point, quit and restart kastfocusp
 
 * If you want a 2nd setup: low and high res need 2 separate focuses for red side, blue side just re-use same focus (since there's only one setup)
   * For high res, might want to just take spatial 
@@ -125,37 +126,36 @@ These are only suggested exposure times for good weather and may need to adjuste
 * record 11 exposures for each side
 
 # Biases
-* close shutter
-* name: bias
-* set exposure time to 0.0s
-* take 11 for each side
+1. close shutter
+2. name: bias
+3. set exposure time to 0.0s
+4. take 11 for each side
 * biases are shared between low and high res
 
 # Imaging polarimetry
-- decker: open
-- slit: open
-- lower filter: V
-- waveplate: in (0.0)
-- dichroic: clear (prevent splitting light that produces wobbling)
-- all light going to the red side
-- grating: mirror
-- grating tilt: 8800
-- blue lamp on for focusing in the V band
-- windowing shared between observers, should note down window setup
+* decker: open
+* slit: open
+* lower filter: V
+* waveplate: in (0.0)
+* dichroic: clear (prevent splitting light that produces wobbling)
+* all light going to the red side
+* grating: mirror
+* grating tilt: 8800
+* blue lamp on for focusing in the V band
+* windowing shared between observers, should note down window setup
 
-- to manually change, #### #### #### #### (must input all 4 window inputs)
-- focus: set decker and slit to smallest values
-- exp time to 2s for 10% super blue, or 10s for regular blue lamp
-- red side focus starting at -8 
+* focus: set decker and slit to smallest values
+* exp time to 2s for 10% super blue, or 10s for regular blue lamp
+* red side focus starting at -8 
 
-- If switching between setups, action -> pending all
+* If switching between setups, action -> pending all
 
-- flatfields and biases for polarimetry
-- upper filter: filter
-- igetter pol=4 side=red n=1 (4 polarizations on red side one exposure)
-- need 5 flats in each filter (lower filter)
-- turn on blue lamp for V filter, red lamp for R and I
-- 1s exposure for blue lamp
-- 90s exposure for red lamp R
-- 6s exposure for red lamp I
-- ~25,000 counts for exposure
+* flatfields and biases for polarimetry
+* upper filter: filter
+* igetter pol=4 side=red n=1 (4 polarizations on red side one exposure)
+* need 5 flats in each filter (lower filter)
+* turn on blue lamp for V filter, red lamp for R and I
+* 1s exposure for blue lamp
+* 90s exposure for red lamp R
+* 6s exposure for red lamp I
+* ~25,000 counts for exposure
