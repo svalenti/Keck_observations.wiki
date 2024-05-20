@@ -66,9 +66,8 @@ These are only suggested exposure times for good weather and may need to adjuste
 * Turn on Hg-Cd and Ne
   * Wait ~3min for blue to warm up (Hg-Cd) (until timer reaches 116min)
   * Can first test red side right away (Ne)
-* sdiagmirror position 2 (guider VNC)
+* sdiagmirror position 2 (in guider VNC) (focuses light into the guider camera)
 * Set slit width to the smallest value
-* diagmirror position 
 * Blue side 20s, red side 3s unrecord exposures
 * Compare lines
   * In one of the spare VNCs, open the website -> instrument -> calibration lamp spectra
@@ -99,7 +98,7 @@ These are only suggested exposure times for good weather and may need to adjuste
 * Lamps: Hg-Cd, Ar, Ne
 * Blue 20s
 * Red 3s
-* diagmirror position 2
+* sdiagmirror position 2
 * Unrecorded test first
   * Check counts (scroll up for recommended counts)
   * Make sure the ends of the arc lines aren't cut off
@@ -108,14 +107,10 @@ These are only suggested exposure times for good weather and may need to adjuste
   * igetblue 3
   * igetred 3
 
-- GUI 3: diagmirror
-- 2: all light to guide camera (good for arc), none to kast
-- flat fields: need in position 3 or 4
-
 # Flats
 * turn off arc lamps
-* slit -> 2"
-* sdiagmir -> 4
+* Slit: 2"
+* sdiagmir position 4
 * unrecorded test
 * Blue side: sup_blue dimmer lamp
   * brighter for high res (100%)
