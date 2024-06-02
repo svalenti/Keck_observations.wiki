@@ -145,6 +145,9 @@ These are only suggested exposure times for good weather and may need to adjuste
   * `[HA]` (check coords)
   * `[DEC]`
   * `[total exposure time]`
+* While taking exposure, send the next target to POCO
+  * Won't start slewing until you tell the OA you're ready
+  * Saves some time in between acquisitions
 
 # Imaging polarimetry
 * decker: open
