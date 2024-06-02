@@ -139,10 +139,10 @@ These are only suggested exposure times for good weather and may need to adjuste
 * Send object name
 * While slewing to target, calculate the parallactic angle
   * Open xterm
-  * >pa
-  * >[HA] (check coords)
-  * >[DEC]
-  * >[total exposure time]
+  * `pa`
+  * `[HA]` (check coords)
+  * `[DEC]`
+  * `[total exposure time]`
 
 # Imaging polarimetry
 * decker: open
