@@ -35,6 +35,8 @@ These are only suggested exposure times for good weather and may need to adjuste
 6. Rearrange windows so they're all visible
 7. For both blue and red side on the 2nd level, set observer name(s)
 8. Load previous setup in blue VNC kast motor control (click "none" -> hoang -> recent lowres setup -> actions -> apply pending)
+9. In a spare VNC: left-click to open the All Sky and Weather browsers. In a new tab under bookmarks navigate to Tele Monitor
+10. Before taking flats make sure the mirror cover is open and dome lights are off (all should be green)
 * Dichroic d57
 * Blue grism 452/3306
 * Red grating 300/7500
@@ -76,7 +78,7 @@ These are only suggested exposure times for good weather and may need to adjuste
 * 5460: strongest Hg line, should show up on both the blue and ride side (red end of blue, blue end of red)
 
 # Focus (unrecorded)
-1. Right-click on 3rd VNC or spare control
+1. Left-click on spare VNC
 2. Select IDL
 3. type kastfocusp and choose side (blue first, then red)
 4. Decker: 1", slit: 0.5"
