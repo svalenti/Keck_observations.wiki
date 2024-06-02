@@ -73,7 +73,7 @@ These are only suggested exposure times for good weather and may need to adjuste
   * In one of the spare VNCs, open the website -> instrument -> calibration lamp spectra
 * Hit r to get row cut on blue side
 * Hit c to get column cut on red side
-* 4358: strongest Hg line, should show up on both the blue and ride side (red end of blue, blue end of red)
+* 5460: strongest Hg line, should show up on both the blue and ride side (red end of blue, blue end of red)
 
 # Focus (unrecorded)
 1. Right-click on 3rd VNC or spare control
