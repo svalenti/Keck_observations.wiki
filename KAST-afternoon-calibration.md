@@ -117,9 +117,10 @@ These are only suggested exposure times for good weather and may need to adjuste
   * brighter for high res (100%)
   * start at level 80 for 14s, check counts
   * want max ~40,000 counts
+* record 11 exposures for each side using the iget commands
 * Red side: normal blue lamp, try 8.5s exposure
 * check brightness of flats to adjust exposure times/lamp level
-* record 11 exposures for each side using the iget commands
+* **Make sure to turn off lamps after taking flats**
 
 # Biases
 1. close shutter
@@ -127,6 +128,21 @@ These are only suggested exposure times for good weather and may need to adjuste
 3. set exposure time to 0.0s
 4. take 11 for each side
 * biases are shared between low and high res
+
+# Start of the night
+* Make sure the starlist is loaded (you can do this before starting calibrations)
+  * 3rd VNC -> coords
+    * bottom-left "New File" -> ~/observers/hoang/starlist_YYYMMDD.txt
+    * bottom-right "AddOns" -> ParAng
+* Highlight target
+* Send to POCO
+* Send object name
+* While slewing to target, calculate the parallactic angle
+  * Open xterm
+  * >pa
+  * >[HA] (check coords)
+  * >[DEC]
+  * >[total exposure time]
 
 # Imaging polarimetry
 * decker: open
