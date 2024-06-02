@@ -149,6 +149,9 @@ These are only suggested exposure times for good weather and may need to adjuste
   * Won't start slewing until you tell the OA you're ready
   * Saves some time in between acquisitions
 
+# End of the night
+* Download data from https://mthamilton.ucolick.org/data/
+
 # Imaging polarimetry
 * decker: open
 * slit: open
