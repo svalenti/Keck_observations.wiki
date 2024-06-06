@@ -153,6 +153,7 @@ These are only suggested exposure times for good weather and may need to adjuste
 * Close the GUI's so the next group can start fresh
 * **Be sure to shut down your VPN connection when you're finished!**
 * Download data from https://mthamilton.ucolick.org/data/
+* Check slack for password
 
 
 # Imaging polarimetry
