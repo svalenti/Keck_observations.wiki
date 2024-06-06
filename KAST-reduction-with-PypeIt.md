@@ -72,15 +72,6 @@ pypeit_flux_calib shane_kast_red.flux
 For some reason the telluric correction stage cannot run without running the coadd1d step beforehand.
 
 For each side check in ds9 what spatial position your trace should be in. Edit the .coadd1d file and comment out the `YOUR_OUTPUT_FILENAME` line (so PypeIt can just use default filenames). Remove lines for files and spatial positions you won't use.
-`                                            filename |                  obj_id`
-  `spec1d_b1031-2024gy_KASTb_20240602T054628.150.fits | SPAT0191-SLIT0193-DET01`
- `spec1d_b1034-2024iss_KASTb_20240602T062306.810.fits | SPAT0192-SLIT0193-DET01`
-  `spec1d_b1032-2024gy_KASTb_20240602T060156.840.fits | SPAT0191-SLIT0193-DET01`
- `spec1d_b1035-2024iss_KASTb_20240602T062851.630.fits | SPAT0193-SLIT0193-DET01`
- `spec1d_b1028-2024inv_KASTb_20240602T045004.220.fits | SPAT0195-SLIT0193-DET01`
-  `spec1d_b1033-2024gy_KASTb_20240602T061348.500.fits | SPAT0191-SLIT0193-DET01`
- `spec1d_b1029-2024inv_KASTb_20240602T045921.380.fits | SPAT0194-SLIT0193-DET01`
-
 
 For each target copy the .coadd1d file.
 
