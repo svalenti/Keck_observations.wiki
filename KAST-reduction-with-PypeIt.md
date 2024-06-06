@@ -56,12 +56,14 @@ Make a text file (`shane_kast_red_sens.txt`) to use the IR algorithm. You can ad
 
 `pypeit_sensfunc spec1d_r10...fits -o kastr_..._sens.fits --sens_file shane_kast_red_sens.txt`
 
-example:
+Example:
+
 `pypeit_sensfunc spec1d_r1028-HD84937_KASTr_20240320T031553.450.fits -o kastr_HD84937_sens.fits --sens_file shane_kast_red_sens.txt`
 
 This will create the sensitivity fits file and QA pdf files. Check the QA files, mainly the one called `..._QA.pdf` and check the fit. 
 
 Run the setup script, which will make a few text files.
+
 `pypeit_flux_setup .`
 
 Edit the `.flux` text file. For the first include the sens.fits file. Just for the blue side, set `extinct_correct = False`. Then run the flux calibration stage:
@@ -92,13 +94,13 @@ Example:
 `pypeit_coadd_1dspec 2023ixf.coadd1d --show`
 
 # Telluric stage
-Run the tellfit stage on the coadd1d output file. Note the redshift.
+Run the tellfit stage on the coadd1d output file.
 
 `pypeit_tellfit coadd1d_...fits --objmodel poly -r [redshift]`
 
 Example:
 
-`pypeit_tellfit coadd1d_2023ixf_KASTr_20240320_20240320.fits --objmodel poly -r 0.00804`
+`pypeit_tellfit coadd1d_2023ixf_KASTr_20240320_20240320.fits --objmodel poly`
 
 # Extra
 Manual extraction syntax in the .pypeit file:
