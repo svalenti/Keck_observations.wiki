@@ -1,39 +1,60 @@
-Heavily based on 
+Heavily based on
+
 https://pypeit.readthedocs.io/en/release/tutorials/kast_howto.html
+
 https://pypeit.readthedocs.io/en/release/coadd1d.html
+
 https://pypeit.readthedocs.io/en/release/telluric.html
 
 You can run PypeIt on dark, or install it on your local computer.
+
 https://pypeit.readthedocs.io/en/release/installing.html
+
+Activate the pypeit environment
 
 `conda activate pypeit`
 
 # Setup
 Create a new directory and sort your raw files into blue and red directories. Then run the setup
+
 `pypeit_setup -r ./raw/blue -s shane_kast_blue -c all -m`
 
+
 Check the .pypeit file, make sure observations are labeled correctly (in particular standards). If everything looks good
+
 `run_pypeit shane_kast_blue_A.pypeit`
 
 This can take ~20-30min to run so go grab a snack while you're waiting. When everything's done and you have Ginga installed, you can use it to visually check the trace(s) the pipeline made on the 2D file.
+
 `pypeit_show_2dspec spec2d_...fit`
+
 
 When this finishes, you can check the QA/ directory to see the wavelength calibration and object-finding positions.
 
 # Create flux calibration file from standard
 
 In the Science/ directory should be 1D and 2D spectral files. Choose whichever standard looks best (good S/N) to use for your sensitivity function.
+
 blue:
+
 `pypeit_sensfunc spec1d_b10...fits -o kastb_..._sens.fits`
+
 example:
+
 `pypeit_sensfunc spec1d_b1027-HD84937_KASTb_20240320T031031.890.fits -o kastb_HD84937_sens.fits`
 
 red:
+
 Make a text file (`shane_kast_red_sens.txt`) to use the IR algorithm. You can adjust the polyorder if necessary.
+
 [sensfunc]
+
     algorithm = IR
+
     polyorder = 8
+
     [[IR]]
+
         polyorder = 8
 
 `pypeit_sensfunc spec1d_r10...fits -o kastr_..._sens.fits --sens_file shane_kast_red_sens.txt`
