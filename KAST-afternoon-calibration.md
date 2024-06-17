@@ -27,16 +27,17 @@ These are only suggested exposure times for good weather and may need to adjuste
   * Note: electronics are shut down from 10am to midday. Wait until afternoon to test
 
 # Pre-calibration setup
-1. Start up software on VNCs (6 total: blue, red, guider, 3 spares)
-2. When the OA or SA give the go-ahead, fill out the observer contact info
+1. Start up software on VNCs (6 total. First 3 are mission critical 8-bit: blue, red, guider. Last 3 are spare windows)
+2. Fill out the observer contact info if mechanics let the instrument go
 3. Close any GUI's from the previous night using built-in functions
 4. Wait for back-end programs to shut down
 5. On blue side VNC, left-click and select the 2nd option (Remote Observation Startup)
 6. Rearrange windows so they're all visible
 7. For both blue and red side on the 2nd level, set observer name(s)
-8. Load previous setup in blue VNC kast motor control (click "none" -> hoang -> recent lowres setup -> actions -> apply pending)
-9. In a spare VNC: left-click to open the All Sky and Weather browsers. In a new tab under bookmarks navigate to Tele Monitor
-10. Before taking flats make sure the mirror cover is open and dome lights are off (all should be green)
+8. Note down collimator positions from previous night (in case of mechanical failure)
+9. Load previous setup in blue VNC kast motor control (click "none" -> hoang -> recent lowres setup -> actions -> apply pending)
+10. In a spare VNC: left-click to open the All Sky and Weather browsers. In a new tab under bookmarks navigate to Tele Monitor
+11. Before taking flats make sure the mirror cover is open and dome lights are off (all should be green)
 * Dichroic d57
 * Blue grism 452/3306
 * Red grating 300/7500
@@ -57,8 +58,10 @@ These are only suggested exposure times for good weather and may need to adjuste
 * Red tilt of 4753 typically gives a range from 5000-11500
 
 ## Determine window size
+* first take an unrecorded bias frame on each side to test electronics
+  * making sure electronics are responsive
 * num row, num column, starting row, starting column
-* to manually change: #### #### #### #### (must type all 4 window inputs)
+* to manually change: #### #### #### #### (must type all 4 window inputs AND hit enter)
 * For spectra first try
   * Red: 2725 525 675 409
   * Blue: 350 2048 840 0
@@ -70,18 +73,19 @@ These are only suggested exposure times for good weather and may need to adjuste
   * Can first test red side right away (Ne)
 * sdiagmirror position 2 (in guider VNC) (focuses light into the guider camera)
 * Set slit width to the smallest value
-* Blue side 20s, red side 3s unrecord exposures
+* Blue side 40s, red side 4s unrecord exposures
 * Compare lines
   * In one of the spare VNCs, open the website -> instrument -> calibration lamp spectra
 * Hit r to get row cut on blue side
 * Hit c to get column cut on red side
 * 5460: strongest Hg line, should show up on both the blue and ride side (red end of blue, blue end of red)
+* Make sure blue side coverage is good as early as possible. It uses a grism so it needs to be manually adjusted if the coverage is off
 
 # Focus (unrecorded)
 1. Left-click on spare VNC
 2. Select IDL
 3. type kastfocusp and choose side (blue first, then red)
-4. Decker: 1", slit: 0.5"
+4. Decker: 1", slit: 0.5" (to simulate a pinhole)
 5. only accept points/lines along the spectral trace, not spatial (ghosts)
 * want single peaks, astigmatism fine (stretching)
 * in motor control move collimator up or down (by 3mm, click the little arrow button), start new exposure, update IDL
