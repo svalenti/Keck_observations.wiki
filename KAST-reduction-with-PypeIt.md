@@ -68,7 +68,7 @@ Run the setup script, which will make a few text files.
 
 Edit the `.flux` text file. For the first include the sens.fits file. Just for the blue side, set `extinct_correct = False`. Then run the flux calibration stage:
 
-pypeit_flux_calib shane_kast_red.flux
+`pypeit_flux_calib shane_kast_red.flux`
 
 # Coadd 1d spectra
 For some reason the telluric correction stage cannot run without running the coadd1d step beforehand.
@@ -96,7 +96,7 @@ Example:
 # Telluric stage
 Run the tellfit stage on the coadd1d output file.
 
-`pypeit_tellfit coadd1d_...fits --objmodel poly -r [redshift]`
+`pypeit_tellfit coadd1d_...fits --objmodel poly`
 
 Example:
 
