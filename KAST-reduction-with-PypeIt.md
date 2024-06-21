@@ -104,7 +104,7 @@ Run the tellfit stage on the coadd1d output file.
 
 Example:
 
-`pypeit_tellfit coadd1d_2023ixf_KASTr_20240320_20240320.fits --objmodel poly`
+`pypeit_tellfit coadd1d_2023ixf_KASTr_20240320_20240320.fits --objmodel poly --plot`
 
 # Extra
 Manual extraction syntax in the .pypeit file:
