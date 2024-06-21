@@ -31,6 +31,10 @@ This can take ~20-30min to run so go grab a snack while you're waiting. When eve
 
 When this finishes, you can check the QA/ directory to see the wavelength calibration and object-finding positions.
 
+To visualize 1d spectra:
+
+`pypeit_show_1dspec Science/spec1d_b27-J1217p3905_KASTb_20150520T045733.560.fits`
+
 ###  Create flux calibration file from standard
 
 In the Science/ directory should be 1D and 2D spectral files. Choose whichever standard looks best (good S/N) to use for your sensitivity function. Run `pypeit_sensfunc` on the spec1d file of the standard of your choice and specify the output name.
