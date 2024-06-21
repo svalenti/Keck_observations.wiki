@@ -33,7 +33,7 @@ When this finishes, you can check the QA/ directory to see the wavelength calibr
 
 To visualize 1d spectra:
 
-`pypeit_show_1dspec Science/spec1d_b27-J1217p3905_KASTb_20150520T045733.560.fits`
+`pypeit_show_1dspec spec1d_...fits`
 
 ###  Create flux calibration file from standard
 
