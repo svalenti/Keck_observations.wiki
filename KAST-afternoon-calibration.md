@@ -2,18 +2,19 @@ This page is for Kast calibration and setup
 
 # Before the night
 ## Scheduling
-* Look for bright objects: <19-20 mag
+* Look for bright objects <19 mag
 * Check following page on DLT40
 * Also search for recent objects from SNEX from the past month
 
 <table>
 <tr><th colspan=2>Point Sources </th></tr>
 <tr><th>Mag</th><th>Exposures</th></tr>
+<tr><td>14</td><td>2x 300</td></tr>  
 <tr><td>15</td><td>2x 600</td></tr>  
-<tr><td>16</td><td>2x 900</td></tr>  
-<tr><td>17</td><td>2x 1200</td></tr>  
-<tr><td>18</td><td>3x 1200</td></tr>
-<tr><td>19</td><td>4x 1200</td></tr>
+<tr><td>16</td><td>2x 1200</td></tr>  
+<tr><td>17</td><td>4x 1200</td></tr>  
+<tr><td>18</td><td>5x 1200</td></tr>
+<tr><td>18.5</td><td>6x 1200</td></tr>
 </table>
 These are only suggested exposure times for good weather and may need to adjusted based on the seeing
 
