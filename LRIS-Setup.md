@@ -9,7 +9,7 @@
 * 560
 
 ## Binning:
-* 1x1
+* 1x1 4 amp
 
 ## Gain
 * Red - high
