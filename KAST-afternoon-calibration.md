@@ -56,7 +56,7 @@ These are only suggested exposure times for good weather and may need to adjuste
 * Recommended counts
   * Red: 20,000-30,000
   * Blue: 20,000-40,000
-* Red tilt of 4753 typically gives a range from 5000-11500
+* Red tilt of 4716 typically gives a range from 5000-11500
 
 ## Determine window size
 * first take an unrecorded bias frame on each side to test electronics
