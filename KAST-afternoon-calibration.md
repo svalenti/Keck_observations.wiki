@@ -42,7 +42,7 @@ These are only suggested exposure times for good weather and may need to adjuste
 * Dichroic d57
 * Blue grism 452/3306
 * Red grating 300/7500
-* Blue side 15.65mm shift (determines blue coverage. If need adjusting, inform technician)
+* Xstage setup: 15.65mm shift (determines blue coverage. If need adjusting, inform technician)
 
 
 ## General notes:
