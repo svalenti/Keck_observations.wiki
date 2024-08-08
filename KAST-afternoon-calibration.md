@@ -130,9 +130,10 @@ These are only suggested exposure times for good weather and may need to adjuste
 * record 11 exposures for each side using the iget commands
 * Red side: normal blue lamp, try 8.5s exposure
 * check brightness of flats to adjust exposure times/lamp level
-* **Make sure to turn off lamps after taking flats**
+* **Turn off lamps after taking flats!**
 
 # Biases
+0. make sure all lamps are off!
 1. close shutter
 2. name: bias
 3. set exposure time to 0.0s
