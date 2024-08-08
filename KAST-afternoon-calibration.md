@@ -42,7 +42,8 @@ These are only suggested exposure times for good weather and may need to adjuste
 * Dichroic d57
 * Blue grism 452/3306
 * Red grating 300/7500
-* Blue side 15.65mm shift (inform OA)
+* Blue side 15.65mm shift (determines blue coverage. If need adjusting, inform technician)
+
 
 ## General notes:
 * Don't record for any throwaway tests (testing window size, exposure times, lamp brightness)
@@ -57,6 +58,7 @@ These are only suggested exposure times for good weather and may need to adjuste
   * Red: 20,000-30,000
   * Blue: 20,000-40,000
 * Red tilt of 4716 typically gives a range from 5000-11500
+* Decker should be at Spect, EXCEPT for focusing
 
 ## Determine window size
 * first take an unrecorded bias frame on each side to test electronics
@@ -95,7 +97,7 @@ These are only suggested exposure times for good weather and may need to adjuste
 * Blue side: just take focus from Y FWHM fit, since astigmatism in X throws off the focus
 * Red side: either take spatial (X) or average (between X and Y)
 * Be more strict with the red side since there are so many lines
-* Can't remove points so if you accidentally accept a bad point, quit and restart kastfocusp
+* Can't remove points so if you accidentally accept a bad point, quit (ctrl+\) and restart kastfocusp
 
 * If you want a 2nd setup: low and high res need 2 separate focuses for red side, blue side just re-use same focus (since there's only one setup)
   * For high res, might want to just take spatial 
