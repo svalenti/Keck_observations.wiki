@@ -73,7 +73,7 @@ These are only suggested exposure times for good weather and may need to adjuste
   * Wait ~3min for blue to warm up (Hg-Cd) (until timer reaches 116min)
   * Can first test red side right away (Ne)
 * sdiagmirror position 2 (in guider VNC) (focuses light into the guider camera)
-* Set slit width to the smallest value
+* Set Decker at Spect and slit width to the smallest value
 * Blue side 40s, red side 4s unrecord exposures
 * Compare lines
   * In one of the spare VNCs, open the website -> instrument -> calibration lamp spectra
