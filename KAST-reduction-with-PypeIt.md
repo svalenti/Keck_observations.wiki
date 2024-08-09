@@ -15,6 +15,8 @@ Activate the pypeit environment
 `conda activate pypeit`
 
 # Setup
+Download data from https://mthamilton.ucolick.org/data/
+
 Create a new directory and sort your raw files into blue and red directories. Then run the setup
 
 `pypeit_setup -r ./raw/blue -s shane_kast_blue -c all -m`
