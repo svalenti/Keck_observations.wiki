@@ -70,7 +70,7 @@ Run the setup script, which will make a few text files.
 
 `pypeit_flux_setup .`
 
-Edit the `.flux` text file. For the first include the sens.fits file. Just for the blue side, set `extinct_correct = False`. Then run the flux calibration stage:
+Edit the `.flux` text file. For the first include the sens.fits file. Just for the blue side, set `extinct_correct = True`. Then run the flux calibration stage:
 
 `pypeit_flux_calib shane_kast_red.flux`
 
