@@ -56,6 +56,7 @@ Make a text file (`shane_kast_red_sens.txt`) to use the IR algorithm. You can ad
         polyorder = 8
         [[IR]]
             polyorder = 8
+            #fit_wv_min_max = 5600,10500 # uncomment if the zeropoint fitting doesn't represent the data well
 
 
 `pypeit_sensfunc spec1d_r10...fits -o kastr_..._sens.fits --sens_file shane_kast_red_sens.txt`
@@ -113,7 +114,17 @@ Manual extraction syntax in the .pypeit file:
 
 (det:spat:spec:FWHM)
 
-If red side telluric model fitting has trouble, identifying the start and end wavelength in the sensitivity file:
+If red side telluric model fitting has trouble, identify the start and end wavelength in the sensitivity file:
 
     [telluric]
         fit_wv_min_max = 5500,12000
+
+Pypeit has difficulty using optimal extraction on bright traces. Add the following lines in the .pypeit file to use boxcar extraction:
+    [reduce]
+        [[extraction]]
+            boxcar_radius = 5.0
+            skip_optimal = True
+        [[findobj]]
+            maxnumber_sci = 1
+            trace_npoly = 7
+            find_fwhm = 1.5
