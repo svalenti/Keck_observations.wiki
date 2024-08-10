@@ -122,6 +122,7 @@ If red side telluric model fitting has trouble, identify the start and end wavel
         fit_wv_min_max = 5500,12000
 
 Pypeit has difficulty using optimal extraction on bright traces. Add the following lines in the .pypeit file to use boxcar extraction:
+
     [reduce]
         [[extraction]]
             boxcar_radius = 5.0
