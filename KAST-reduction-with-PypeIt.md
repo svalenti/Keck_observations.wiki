@@ -130,3 +130,6 @@ Pypeit has difficulty using optimal extraction on bright traces. Add the followi
             maxnumber_sci = 1
             trace_npoly = 7
             find_fwhm = 1.5
+
+The blue and red sides do not overlap very well since we're using the d57 dichroic. You can get a sense of the sensitivity around the 5700 angstrom mark by scrolling down this page:
+https://mthamilton.ucolick.org/techdocs/instruments/kast/hw_commonPath.html
