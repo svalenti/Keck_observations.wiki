@@ -1,6 +1,6 @@
 # LRIS Calibration Exposures
 
-## Grating Angle:
+## Grating Angle (We usually do not do this anymore!):
 * Use Hg, Ne, Ar, Cd, Zn, Kr, Xe lamps for checking wavelength on Red detector
 * Set WAVELEN = 7770
 * Want Ne 5852 @ x = 420 (approximately)
