@@ -9,6 +9,14 @@
     * copy over to night directory (listed in PIG on iris control0 desktop)
 * Record in log sheet 
 
+
+## Transfer the data to dark (Pyjama Mode)
+* Right click on any LRIS Desktop > Login Windows > xterm@VNC host
+* type ```cdata``` and press enter which will take you to your data directory say ```/s/sdata243/lris#/2020sep14```
+* type ```scp *.fits NAME@physauth.physics.ucdavis.edu:/home/NAME/Keck/ ``` replace NAME with your physauth account username. This will copy your data onto your physauth account. (Make sure to make a folder called Keck in your directory beforehand)
+* you can then ```cp``` all this data into ```/dark/hal/data/2xxxxxxx_lris/```
+
+
 ## Transfer the data to dark
 * Go to the Keck data directory for that night on dark
 * Type: 
@@ -54,3 +62,6 @@ ka0#hoku (replace # with the account number)
 mget *.fits
 ```
 to download all the fits files to to dark data directory
+
+
+
