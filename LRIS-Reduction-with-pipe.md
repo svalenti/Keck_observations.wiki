@@ -13,16 +13,8 @@ Start idl
 `.compile lpipe`
 run `lpipe`
 
-Pipeline is good but sometimes misses the object. Look at spectra and if the spectrum was missed, then change the aperture for that object
-
-produce ascii files: `lris*.spec` that have the header and then data
-
-`lrisplotall`
-creates [`lrisspectra.ps`](`http://lrisspectra.ps/`)
-
-`setapertures`
-shows objects and extraction regions
-select center (or width) on left and then drag on plot
+Pipeline is good but sometimes misses the object. Look at spectra and if the spectrum was missed, then change the aperture for that object produce ascii files: `lris*.spec` that have the header and then data`lrisplotall` creates [`lrisspectra.ps`](`http://lrisspectra.ps/`)
+`setapertures` shows objects and extraction regions select center (or width) on left and then drag on plot
 
 When finished setting apertures:
 `lpipe, start=‘extract’, /redo`
