@@ -22,6 +22,8 @@ A few extra notes:
      * For long-slit focus, we can use a new focus GUI:
          - LRIS Utilities --> New Focus GUI
          - Follow the steps on the GUI
+     * save_state state_YYYYMMDD (don't add .txt to the end)
+     * restore_state state_YYYYMMDD
 * Check/Set readout windowing 
     * red XPOSE: CMD --> CCD Window long slit 
     * blue XPOSE: CMD --> Window full frame mosaic (1x1)
