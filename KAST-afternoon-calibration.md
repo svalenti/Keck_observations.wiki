@@ -66,7 +66,7 @@ These are only suggested exposure times for good weather and may need to adjuste
 * num row, num column, starting row, starting column
 * to manually change: #### #### #### #### (must type all 4 window inputs AND hit enter)
 * For spectra first try
-  * Red: 2725 525 675 409
+  * Red: 2725 600 675 220 (if this doesn't work, try 2725 525 675 409 or experiment with the values)
   * Blue: 350 2048 840 0
 * For imaging polarimetry try:
   * 350 410 2020 424
