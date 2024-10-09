@@ -146,6 +146,8 @@ These are only suggested exposure times for good weather and may need to adjuste
   * 3rd VNC -> coords
     * bottom-left "New File" -> ~/observers/hoang/starlist_YYYMMDD.txt
     * bottom-right "AddOns" -> ParAng
+* For red and blue standards exposure times are different to avoid saturation! Refer to the following table for your chosen standard
+* Add Table from Foley group
 * Highlight target
 * Send to POCO
 * Send object name
