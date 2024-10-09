@@ -148,6 +148,7 @@ These are only suggested exposure times for good weather and may need to adjuste
     * bottom-right "AddOns" -> ParAng
 * For red and blue standards exposure times are different to avoid saturation! Refer to the following table for your chosen standard
 * Add Table from Foley group
+* Decker -> Spect & Slit -> 2 arcsec 
 * Highlight target
 * Send to POCO
 * Send object name
