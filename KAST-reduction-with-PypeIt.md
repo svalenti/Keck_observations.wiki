@@ -21,12 +21,11 @@ Create a new directory and sort your raw files into blue and red directories. Th
 
 `pypeit_setup -r ./raw/blue -s shane_kast_blue -c all -m`
 
-
 Check the .pypeit file, make sure observations are labeled correctly (in particular standards). If everything looks good
 
 `run_pypeit shane_kast_blue_A.pypeit`
 
-This can take ~20-30min to run so go grab a snack while you're waiting. When everything's done and you have Ginga installed, you can use it to visually check the trace(s) the pipeline made on the 2D file.
+Do the same for the red side. This can take ~20-30min to run so go grab a snack while you're waiting. When everything's done and you have Ginga installed, you can use it to visually check the trace(s) the pipeline made on the 2D file.
 
 `pypeit_show_2dspec spec2d_...fit`
 
