@@ -68,6 +68,7 @@ These are only suggested exposure times for good weather and may need to adjuste
 * For spectra first try
   * Red: 2725 600 675 220 (if this doesn't work, try 2725 525 675 409 or experiment with the values)
   * Blue: 350 2048 840 0
+* Make sure you are not zoomed in too much! Zoom out and see if you get the full line
 * For imaging polarimetry try:
   * 350 410 2020 424
 * Red side: expand sline lamp GUI
@@ -128,7 +129,7 @@ These are only suggested exposure times for good weather and may need to adjuste
   * start at level 80 for 14s, check counts
   * want max ~40,000 counts
 * record 11 exposures for each side using the iget commands
-* Red side: normal blue lamp, try 8.5s exposure
+* Red side: normal blue lamp, try 8.5s exposure (Aim for ~20,000 - 30,000 counts)
 * check brightness of flats to adjust exposure times/lamp level
 * **Turn off lamps after taking flats!**
 
