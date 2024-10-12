@@ -106,7 +106,7 @@ These are only suggested exposure times for good weather and may need to adjuste
 * none -> save setup -> save as -> /home/user/observers/hoang
 
 # Arcs
-* Slit: 0.5"
+* Two sets: slit 0.5" and 2.0"
 * Lamps: Hg-Cd, Ar, Ne
 * sdiagmirror position 2
 * Unrecorded test first
