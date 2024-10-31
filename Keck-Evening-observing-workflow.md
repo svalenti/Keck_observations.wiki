@@ -12,7 +12,8 @@
 
 ## Transfer the data to dark (Pyjama Mode)
 * Right click on any LRIS Desktop > Login Windows > xterm@VNC host
-* type ```cdata``` and press enter which will take you to your data directory say ```/s/sdata243/lris#/2020sep14```
+* type ```cdata``` and press enter which will take you to your data directory say ```/s/sdata###/lris#/YYYYmmmDD```
+* guider images are located in ```/s/nightly1/YY/MM/DD/``` and are labeled as ```lrisslit_*.fits```. Copy them over to the data directory above
 * type ```scp *.fits NAME@physauth.physics.ucdavis.edu:/home/NAME/Keck/ ``` replace NAME with your physauth account username. This will copy your data onto your physauth account. (Make sure to make a folder called Keck in your directory beforehand)
 * you can then ```cp``` all this data into ```/dark/hal/data/2xxxxxxx_lris/```
 
