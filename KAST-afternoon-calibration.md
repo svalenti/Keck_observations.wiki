@@ -6,6 +6,7 @@ This page is for Kast calibration and setup
 * Check following page on DLT40
 * Also search for recent objects from SNEX from the past month
 
+These are only suggested exposure times for good weather and may need to adjusted based on the seeing
 <table>
 <tr><th colspan=2>Point Sources </th></tr>
 <tr><th>Mag</th><th>Exposures</th></tr>
@@ -16,7 +17,22 @@ This page is for Kast calibration and setup
 <tr><td>18</td><td>5x 1200</td></tr>
 <tr><td>18.5</td><td>6x 1200</td></tr>
 </table>
-These are only suggested exposure times for good weather and may need to adjusted based on the seeing
+
+<table>
+<tr><th colspan=6>Blue Standards </th></tr>
+<tr><th>Name</th><th>RA</th><th>DEC</th><th>V mag</th><th>Blue exp</th><th>Red exp</th></tr>
+<tr><td>Feige 34 </td><td> 10:39:36.74 </td><td> +43:06:09.30 </td><td> 11.2 </td><td> 180 </td><td> 100</td></tr> 
+<tr><td>BD+284211 </td><td> 21:51:11.07 </td><td> +28:51:50.40 </td><td> 10.5 </td><td> 180 </td><td> 100</td></tr> 
+<tr><td>Feige 110 </td><td> 23:19:58.00 </td><td> -05:09:55.80 </td><td> 11.8 </td><td> 240 </td><td> 150</td></tr> 
+<tr><td>G191-B2B </td><td> 05:05:30.62 </td><td> +52:49:54.0 </td><td> 11.8 </td><td> 240 </td><td> 150</td></tr> 
+<tr><td>HZ44 </td><td> 13:23:35.26 </td><td> +36:07:59.50 </td><td> 11.7 </td><td> 240 </td><td> 150</td></tr> 
+<tr><td>BD+332642 </td><td> 15:51:59.89 </td><td> +32:56:54.33 </td><td> 10.7 </td><td> 180 </td><td> 100</td></tr> 
+</table>
+
+<table>
+<tr><th colspan=6>Red Standards </th></tr>
+<tr><th>Name</th><th>RA</th><th>DEC</th><th>V mag</th><th>Blue exp</th><th>Red exp</th></tr>
+</table>
 
 ## Remote observing software
 * https://mthamilton.ucolick.org/techdocs/remoteObs/homeobserving/intro/
