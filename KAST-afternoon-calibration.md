@@ -21,17 +21,21 @@ These are only suggested exposure times for good weather and may need to adjuste
 <table>
 <tr><th colspan=6>Blue Standards </th></tr>
 <tr><th>Name</th><th>RA</th><th>DEC</th><th>V mag</th><th>Blue exp</th><th>Red exp</th></tr>
-<tr><td>Feige 34 </td><td> 10:39:36.74 </td><td> +43:06:09.30 </td><td> 11.2 </td><td> 180 </td><td> 100</td></tr> 
+<tr><td>Feige 34  </td><td> 10:39:36.74 </td><td> +43:06:09.30 </td><td> 11.2 </td><td> 180 </td><td> 100</td></tr> 
 <tr><td>BD+284211 </td><td> 21:51:11.07 </td><td> +28:51:50.40 </td><td> 10.5 </td><td> 180 </td><td> 100</td></tr> 
 <tr><td>Feige 110 </td><td> 23:19:58.00 </td><td> -05:09:55.80 </td><td> 11.8 </td><td> 240 </td><td> 150</td></tr> 
-<tr><td>G191-B2B </td><td> 05:05:30.62 </td><td> +52:49:54.0 </td><td> 11.8 </td><td> 240 </td><td> 150</td></tr> 
-<tr><td>HZ44 </td><td> 13:23:35.26 </td><td> +36:07:59.50 </td><td> 11.7 </td><td> 240 </td><td> 150</td></tr> 
+<tr><td>G191-B2B  </td><td> 05:05:30.62 </td><td> +52:49:54.0  </td><td> 11.8 </td><td> 240 </td><td> 150</td></tr> 
+<tr><td>HZ44      </td><td> 13:23:35.26 </td><td> +36:07:59.50 </td><td> 11.7 </td><td> 240 </td><td> 150</td></tr> 
 <tr><td>BD+332642 </td><td> 15:51:59.89 </td><td> +32:56:54.33 </td><td> 10.7 </td><td> 180 </td><td> 100</td></tr> 
 </table>
 
 <table>
 <tr><th colspan=6>Red Standards </th></tr>
 <tr><th>Name</th><th>RA</th><th>DEC</th><th>V mag</th><th>Blue exp</th><th>Red exp</th></tr>
+<tr><td>HD19445  </td><td> 03:08:25.86 </td><td> +26:20:05.70 </td><td> 8.1 </td><td> 40  </td><td> 10</td></tr> 
+<tr><td>HD84937  </td><td> 09:48:56.09 </td><td> +13:44:39.30 </td><td> 8.3 </td><td> 60  </td><td> 20</td></tr> 
+<tr><td>BD262606 </td><td> 14:49:02.35 </td><td> +25:42:09.10 </td><td> 9.7 </td><td> 135 </td><td> 40</td></tr> 
+<tr><td>BD174708 </td><td> 22:11:31.37 </td><td> +18:05:34.20 </td><td> 9.5 </td><td> 135 </td><td> 35</td></tr> 
 </table>
 
 ## Remote observing software
