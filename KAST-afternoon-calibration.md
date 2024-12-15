@@ -2,7 +2,8 @@ This page is for Kast calibration and setup
 
 # Before the night
 ## Scheduling
-* Look for bright objects <19 mag
+* Look for bright objects <19 mag.
+* Check Shane pointing constrains https://mthamilton.ucolick.org/techdocs/telescopes/Shane/pointing/
 * Check following page on DLT40
 * Also search for recent objects from SNEX from the past month
 
