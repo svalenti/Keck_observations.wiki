@@ -9,6 +9,7 @@ A few extra notes:
 * Set Central wavelength from command line (LRISSERVER) (don't use XLRIS GUI) - (open xterm with R-click -> Login Windows -> xterm@LRISserver (LRIS))
     * wgrating \<your grating\> \<your cenwave\>
     * example: wgrating 400/8500 7770
+* Make sure filters on both sides are set to clear!
 * Focus:
     * Imaging (https://www2.keck.hawaii.edu/inst/lris/focus.html): 
          - right click tan desktop --> LRIS utilities --> Run Focus loops --> DOME blue side only (auto configures and starts focus sweep
