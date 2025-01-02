@@ -33,4 +33,9 @@ A few extra notes:
 * Observing Logs (list of images taken)
     * In blue window right click to get Keck Menu --> WebBrowsers --> launch firefox
     * navigate to http://observinglogs
+
+* To manually set focus values with LRISSERVER (terminal) (s for show, m for modify):
+    * `s redfocus`
+    * `s blufocus`
+    * `m blufocus = -3869`
    
