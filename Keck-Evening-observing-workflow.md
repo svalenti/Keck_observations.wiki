@@ -11,6 +11,7 @@
 
 
 ## Transfer the data to dark (Pyjama Mode)
+* Note: directory names will have the UTC date, not local start date
 * Right click on any LRIS Desktop > Login Windows > xterm@VNC host
 * type ```cdata``` and press enter which will take you to your data directory say ```/s/sdata###/lris#/YYYYmmmDD```
   * optional: type ```obslog``` in the data directory to get a command-line log list
