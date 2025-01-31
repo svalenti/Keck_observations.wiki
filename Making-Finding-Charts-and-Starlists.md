@@ -5,7 +5,7 @@
 
 * Open a terminal in `/dark/hal/test_yize/finding_chart/` and type `ds9&` to open a ds9 window in the background. Make sure you are logged into `hal` and have activated `halenv` (type `source activate halenv`)
 
-* Run `python FC_new.py raw_images/2024xxx_raw.fits --ingest` with any other options you would like to add to make a good finding chart (e.g., better contrast in z-scale etc. Type --help after the python command for more options)
+* Run `python FC_new.py raw_images/2024xxx_raw.fits --ingest` with any other options you would like to add to make a good finding chart (e.g., better contrast in z-scale etc. Type `--help` after the python command for more options)
 
 * The image will open up in the background `ds9` window. Follow the instructions on the terminal to point out the SN on the image using the `a` key and `q` to quit. You will then be prompted to point to at least three offset stars. 
 
