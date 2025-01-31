@@ -4,16 +4,15 @@
 
  Split  =d57 
 
+blue DATASEC.  [1:2048,1:350]
+
+
 ## red
  Grating = 300/7500
 
  Bsplit = d57
 
-Use the following data section:
-
-blue  [1:2048,1:350]
-
-red   [1:600,1:2725]
+red DATASEC  [1:600,1:2725]
 
 # check arc range
 ## red arcs
