@@ -1,11 +1,20 @@
 # Making a Finding Chart 
 * If the new object is on TNS, go to the `TNS Transients` option on [SNDavis Upload Page](https://dark.physics.ucdavis.edu/sndavis/upload), and type in the name of the object. Click `Add`. This adds the coordinates, etc., of the object from TNS to the SNDavis database. 
+
 * Find a good early-time clear image of the object from SNeX (possibly in _r_ or _i_ bands) and upload it to `/dark/hal/test_yize/finding_chart/raw_images/` with the filename format '2024xxx_raw.fits'
+
 * Open a terminal in `/dark/hal/test_yize/finding_chart/` and type `ds9&` to open a ds9 window in the background. Make sure you are logged into `hal` and have activated `halenv` (type `source activate halenv`)
+
 * Run `python FC_new.py raw_images/2024xxx_raw.fits --ingest` with any other options you would like to add to make a good finding chart (e.g., better contrast in z-scale etc. Type --help after the python command for more options)
+
 * The image will open up in the background `ds9` window. Follow the instructions on the terminal to point out the SN on the image using the `a` key and `q` to quit. You will then be prompted to point to at least three offset stars. 
+
 * Press `q` to quit out of the interactive mode, and the script will create a `.png` file for you. If you are satisfied with the image, press the `Save` icon to save it in `/dark/hal/test_yize/finding_chart/` in the format `24xxx_fc.png`
+
 * Upload this FC to the GitHub repo under [svalenti/Keck_Observations/Finding_chart](https://github.com/svalenti/Keck_observations/tree/master/Finding_chart) for ease of access. 
-* Go to the `sndavis` database using your favorite database management system (e.g., Sequel Ace) and check if the offset star coordinates were ingested with the right SN in the `offsetstars` table
+
+* [Optional] Go to the `sndavis` database using your favorite database management system (e.g., Sequel Ace) and check if the offset star coordinates were ingested with the right SN in the `offsetstars` table
+
+***
 
 # Making a Starlist
