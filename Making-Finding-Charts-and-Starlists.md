@@ -7,7 +7,7 @@
 
 * Run `python FC_new.py raw_images/2024xxx_raw.fits --ingest` with any other options you would like to add to make a good finding chart (e.g., better contrast in z-scale etc. Type `--help` after the python command for more options)
 
-* The image will open up in the background `ds9` window. Follow the instructions on the terminal to point out the SN on the image using the `a` key and `q` to quit. You will then be prompted to point to at least three offset stars. 
+* The image will open up in the background `ds9` window. Follow the instructions on the terminal to point out the SN on the image using the `a` key and `q` to quit. You will then be prompted to point to at least three offset stars. Again, use the `a` key to select the stars and `q` to quit out, once you are done. 
 
 * Press `q` to quit out of the interactive mode, and the script will create a `.png` file for you. If you are satisfied with the image, press the `Save` icon to save it in `/dark/hal/test_yize/finding_chart/` in the format `24xxx_fc.png`
 
