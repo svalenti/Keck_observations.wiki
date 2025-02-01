@@ -26,8 +26,6 @@
 
 * But a typical command will look something like `python starlist.py -n 2024xxa 2024xxb 2024xxc -s BDxx HZxx -b 2023xxa 2023xxb -o starlist_20240101.txt`, where `-n` specifies your list of targets, `-b` specifies your list of backups, `-s` your list of standards and `-o` specify your output file name.
 
-* NOTE: 
-1. Make sure the standards you chose exist in `/dark/hal/test_darshana/standards.txt,` or you will have an error message in your output starlist. Also, this code only takes 2 or 4 standards and places the first one/two in the beginning and the last one/two at the end of the target list, as this is "standard" practice. It doesn't distinguish between reds and blues. 
-2. There is no limit to targets and backups
+* NOTE: Make sure the standards you chose exist in `/dark/hal/test_darshana/standards.txt,` or you will have an error message in your output starlist. Also, this code only takes 2 or 4 standards and places the first one/two in the beginning and the last one/two at the end of the target list, as this is "standard" practice. It doesn't distinguish between reds and blues. There is no limit on the number of targets and backups
 
 * Finally, in your output you get a starlist in .txt format, ready to send to the observatory. 
