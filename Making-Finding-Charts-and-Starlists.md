@@ -17,4 +17,6 @@
 
 ***
 
-# Making a Starlist
+# Making a Starlist (for a KAST night)
+* After you have a plan ready for the night, know what standards and objects you want to observe in what order, and have made the required FCs and ingested the data as directed above in the database, you are now ready to make the starlist that you want to send the telescope operators at least 12 hrs in advance of the observation night.
+* Open a terminal in `/dark/hal/test_darshana/`. Make sure you are logged in as `hal` and have activated `pypeit` (`source activate pypeit`)
