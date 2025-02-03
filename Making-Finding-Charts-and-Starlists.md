@@ -29,3 +29,8 @@
 * NOTE: Make sure the standards you chose exist in `/dark/hal/test_darshana/standards.txt,` or you will have an error message in your output starlist. Also, this code only takes 2 or 4 standards and places the first one/two in the beginning and the last one/two at the end of the target list, as this is "standard" practice. It doesn't distinguish between reds and blues. There is no limit on the number of targets and backups
 
 * Finally, in your output you get a starlist in .txt format, ready to send to the observatory. 
+
+
+## Upcoming updates: 
+* Compatibility with other telescopes e.g. IRTF 
+* Reading the targets straight from the Plan of the night instead of manually entering the list of targets.
