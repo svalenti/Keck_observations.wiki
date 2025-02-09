@@ -71,7 +71,7 @@ These are only suggested exposure times for good weather and may need to adjuste
 * Observation number: start at 1001
 * Read speed: slow
 * Binning: 1x1
-* Make sure the shutter's open (except when taking biases)
+* Make sure the shutter is open (except when taking biases)
 * Blue coverage set up from the beginning, can't change
   * Can be referenced for all future nights
 * Red coverage can be changed
@@ -87,11 +87,9 @@ These are only suggested exposure times for good weather and may need to adjuste
 * num row, num column, starting row, starting column
 * to manually change: #### #### #### #### (must type all 4 window inputs AND hit enter)
 * For spectra first try
-  * Red: 2725 600 675 220 (if this doesn't work, try 2725 525 675 409 or experiment with the values)
+  * Red: 2725 600 675 220
   * Blue: 350 2048 840 0
 * Make sure you are not zoomed in too much! Zoom out and see if you get the full line
-* For imaging polarimetry try:
-  * 350 410 2020 424
 * Red side: expand sline lamp GUI
 * Turn on Hg-Cd and Ne
   * Wait ~3min for blue to warm up (Hg-Cd) (until timer reaches 116min)
@@ -133,8 +131,12 @@ These are only suggested exposure times for good weather and may need to adjuste
 * Unrecorded test first
   * Check counts (scroll up for recommended counts)
   * Make sure the ends of the arc lines aren't cut off
-* Blue: 20s
-* Red: 3s
+* 0.5" set
+  * Blue: 30s
+  * Red: 3s
+* 2.0" set
+  * Blue: 15s
+  * Red: 2s
 * If everything looks good, record and take multiple exposures
   * left-click -> xterm to open up terminal
   * igetblue 3
@@ -191,6 +193,8 @@ These are only suggested exposure times for good weather and may need to adjuste
 
 
 # Imaging polarimetry
+* Window size: 350 410 2020 424
+  * Both sides? Check in the future
 * decker: open
 * slit: open
 * lower filter: V
