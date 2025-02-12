@@ -55,7 +55,7 @@ These are only suggested exposure times for good weather and may need to adjuste
 4. Wait for back-end programs to shut down
 5. On blue side VNC, left-click and select the 2nd option (Remote Observation Startup)
 6. Rearrange windows so they're all visible
-7. For both blue and red side on the 2nd level, set observer name(s)
+7. For both blue and red side on the 2nd level: set observer name(s). Press `enter` to commit changes
 8. Note down collimator positions from previous night (in case of mechanical failure)
 9. Load previous setup in blue VNC kast motor control (click "none" -> hoang -> recent lowres setup -> actions -> apply pending)
 10. In a spare VNC: left-click to open the All Sky and Weather browsers. In a new tab under bookmarks navigate to Tele Monitor
