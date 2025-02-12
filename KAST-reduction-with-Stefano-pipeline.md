@@ -2,6 +2,13 @@ Connect to dark
 
 `source activate halenv`
 
+# Log observations
+`python /dark/hal/git/sndavis/spectrascript/ingestlog_kast.py/ --directory /dark/hal/data/DATADIRECTORY/`
+
+example:
+
+`python /dark/hal/git/sndavis/spectrascript/ingestlog_kast.py/ --directory /dark/hal/data/20250209_Lick/rawdata/`
+
 # Setup/Pre-Reduction
 
 `cd` to your data directory with the raw data files
@@ -50,3 +57,7 @@ Typing just `kast1D.py` will produce a list of science, standard, and calibratio
 `--showspectra` option plots all final spectra
 
 Final reduced spectra will have filenames like `kast_<name>_<YYYYMMDD>_merge_e.fits`
+
+# Extra stuff
+Editing fits header:
+http://tdc-www.harvard.edu/wcstools/edhead.html
