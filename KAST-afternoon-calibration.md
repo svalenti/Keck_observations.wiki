@@ -87,8 +87,8 @@ These are only suggested exposure times for good weather and may need to adjuste
 * num row, num column, starting row, starting column
 * to manually change: #### #### #### #### (must type all 4 window inputs AND hit enter)
 * For spectra first try
-  * Red: 2725 600 675 220
-  * Blue: 350 2048 840 0
+  * Blue window: 400 2048 800 0
+  * Red window: 2725 400 650 420
 * Make sure you are not zoomed in too much! Zoom out and see if you get the full line
 * Red side: expand sline lamp GUI
 * Turn on Hg-Cd and Ne
