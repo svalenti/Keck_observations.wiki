@@ -169,9 +169,9 @@ These are only suggested exposure times for good weather and may need to adjuste
   * 3rd VNC -> coords
     * bottom-left "New File" -> ~/observers/hoang/starlist_YYYMMDD.txt
     * bottom-right "AddOns" -> ParAng
-* For red and blue standards exposure times are different to avoid saturation! Refer to the following table for your chosen standard
-* Add Table from Foley group
-* Decker -> Spect & Slit -> 2 arcsec 
+* For red and blue standards exposure times are different to avoid saturation! Refer to the table above for your chosen standard
+* Decker -> Spect
+* Slit -> 2 arcsec
 * Highlight target
 * Send to POCO
 * Send object name
@@ -180,8 +180,10 @@ These are only suggested exposure times for good weather and may need to adjuste
   * `pa`
   * `[HA]` (check coords)
   * `[DEC]`
-  * `[total exposure time]`
-* While taking exposure, send the next target to POCO
+  * `[total exposure time]`;
+* The OA might ask you to narrow the slit to 0.5'' to locate and center the target
+  * Remember to open the slit back up to 2'' before exposing!
+* While taking exposure, you can send the next target to POCO
   * Won't start slewing until you tell the OA you're ready
   * Saves some time in between acquisitions
 
