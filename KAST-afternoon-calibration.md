@@ -149,7 +149,7 @@ These are only suggested exposure times for good weather and may need to adjuste
 * unrecorded test
 * Blue side: sup_blue dimmer lamp
   * brighter for high res (100%)
-  * start at level 80 for 14s, check counts
+  * start at level 80 for 20s
   * want max ~40,000 counts
 * record 11 exposures for each side using the iget commands
 * Red side: normal blue lamp, try 8.5s exposure (Aim for ~20,000 - 30,000 counts)
