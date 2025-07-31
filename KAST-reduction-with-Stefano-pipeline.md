@@ -3,11 +3,11 @@ Connect to dark
 `source activate halenv`
 
 # Log observations
-`python /dark/hal/git/sndavis/spectrascript/ingestlog_kast.py/ --directory /dark/hal/data/DATADIRECTORY/`
+`python /dark/hal/git/sndavis/spectrascript/ingestlog_kast.py --directory /dark/hal/data/DATADIRECTORY/`
 
 example:
 
-`python /dark/hal/git/sndavis/spectrascript/ingestlog_kast.py/ --directory /dark/hal/data/20250209_Lick/rawdata/`
+`python /dark/hal/git/sndavis/spectrascript/ingestlog_kast.py --directory /dark/hal/data/20250209_Lick/rawdata/`
 
 # Setup/Pre-Reduction
 
@@ -48,6 +48,7 @@ To run each individual stage interactively:
 To run a particular stage and all subsequent stages automatically, add a + sign in front of the stage name. Examples:
 
 `kast1D.py --stage cosmic+ -F` will run all stages from `cosmic` to `atmo`
+
 `kast1D.py --stage flux+ -F` will run all stages from `flux` to `atmo`
 
 Typing just `kast1D.py` will produce a list of science, standard, and calibration files and the stages they've been run through
