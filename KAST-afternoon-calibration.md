@@ -35,7 +35,6 @@ These are only suggested exposure times for good weather and may need to adjuste
 <tr><th>Name</th><th>RA</th><th>DEC</th><th>V mag</th><th>Blue exp</th><th>Red exp</th></tr>
 <tr><td>HD19445  </td><td> 03:08:25.86 </td><td> +26:20:05.70 </td><td> 8.1 </td><td> 40  </td><td> 10</td></tr> 
 <tr><td>HD84937  </td><td> 09:48:56.09 </td><td> +13:44:39.30 </td><td> 8.3 </td><td> 60  </td><td> 20</td></tr> 
-<tr><td>BD262606 </td><td> 14:49:02.35 </td><td> +25:42:09.10 </td><td> 9.7 </td><td> 135 </td><td> 40</td></tr> 
 <tr><td>BD174708 </td><td> 22:11:31.37 </td><td> +18:05:34.20 </td><td> 9.5 </td><td> 135 </td><td> 35</td></tr> 
 </table>
 
