@@ -106,7 +106,7 @@ These are only suggested exposure times for good weather and may need to adjuste
 # Focus (unrecorded)
 1. Left-click on spare VNC
 2. Select IDL
-3. type kastfocusp and choose side (blue first, then red)
+3. type kastfocusp (or hit the up-arrow) and choose side (blue first, then red)
 4. Decker: 1", slit: 0.5" (to simulate a pinhole)
 5. Blue 40s, red 4s
 6. only accept points/lines along the spectral trace, not spatial (ghosts)
