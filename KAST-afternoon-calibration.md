@@ -76,7 +76,7 @@ These are only suggested exposure times for good weather and may need to adjuste
 * Red coverage can be changed
 * Recommended counts
   * Red: 20,000-30,000
-  * Blue: 20,000-40,000
+  * Blue: 35,000-40,000
 * Red tilt of 4716 typically gives a range from 5000-11500
 * Decker should be at Spect, EXCEPT for focusing
 
@@ -132,6 +132,7 @@ These are only suggested exposure times for good weather and may need to adjuste
 * Unrecorded test first
   * Check counts (scroll up for recommended counts)
   * Make sure the ends of the arc lines aren't cut off
+* **General note: check previous logofthenight.md's for updated exposure times**
 * 0.5" set
   * Blue: 30s
   * Red: 3s
