@@ -123,9 +123,11 @@ These are only suggested exposure times for good weather and may need to adjuste
 * If you want a 2nd setup: low and high res need 2 separate focuses for red side, blue side just re-use same focus (since there's only one setup)
   * For high res, might want to just take spatial 
 * After finishing focus, update the motor control with collimator positions
+* Switch Decker back to Spect
 * none -> save setup -> save as -> /home/user/observers/hoang
 
 # Arcs
+* Decker: Spect
 * Two sets: slit 0.5" and 2.0"
 * Lamps: Hg-Cd, Ar, Ne
 * sdiagmirror position 2
