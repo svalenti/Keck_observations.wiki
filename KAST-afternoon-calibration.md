@@ -105,7 +105,7 @@ These are only suggested exposure times for good weather and may need to adjuste
 * 5460: strongest Hg line, should show up on both the blue and ride side (red end of blue, blue end of red)
 * Make sure blue side coverage is good as early as possible. It uses a grism so it needs to be manually adjusted if the coverage is off
 
-# Focus (unrecorded)
+# Focus (unrecorded, and keep the respective lamps on from above)
 1. Left-click on spare VNC
 2. Select IDL
 3. type kastfocusp (or hit the up-arrow) and choose side (blue first, then red)
