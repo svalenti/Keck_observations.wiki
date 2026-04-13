@@ -112,6 +112,7 @@ These are only suggested exposure times for good weather and may need to adjuste
 4. Decker: 1", slit: 0.5" (to simulate a pinhole)
 5. Blue 40s, red 4s
 6. only accept points/lines along the spectral trace, not spatial (ghosts)
+* you only need to do this once, the same points will be used for all subsequent exposures as you vary collimator positions 
 * want single peaks, astigmatism fine (stretching)
 * in motor control move collimator up or down (by 3mm, click the little arrow button), start new exposure, update IDL
 * take enough exposures to ensure a nice spatial minimum (suggest 3 or 4 going up, 3 or 4 going down)
