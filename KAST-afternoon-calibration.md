@@ -58,7 +58,6 @@ These are only suggested exposure times for good weather and may need to adjuste
 8. Note down collimator positions from previous night (in case of mechanical failure)
 9. Load previous setup in blue VNC kast motor control (click "none" -> hoang -> recent lowres setup -> actions -> apply pending)
 10. In a spare VNC: left-click to open the All Sky and Weather browsers. In a new tab under bookmarks navigate to Tele Monitor
-11. Before taking flats make sure the mirror cover is open and dome lights are off (all should be green)
 * Dichroic d57
 * Blue grism 452/3306
 * Red grating 300/7500
@@ -148,7 +147,7 @@ These are only suggested exposure times for good weather and may need to adjuste
   * igetblue 3
   * igetred 3
 
-# Flats
+# Flats [Before taking flats make sure the mirror cover is open and dome lights are off (all should be green)]
 * turn off arc lamps
 * Slit: 2"
 * sdiagmir position 4
